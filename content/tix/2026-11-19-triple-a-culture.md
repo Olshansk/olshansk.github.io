@@ -7,14 +7,18 @@ tags: ["TIX", "TodayIIdeated"]
 source: "https://x.com/olshansky/status/2124628710082953493"
 ---
 
-Everyone talks about A players. I think we should talk more about AAA culture.
+A lot of ink has been spilled on the topic of A players. Recently, I experienced Triple-A culture firsthand.
 
-- **Accountability is what you bring.** You follow through on what you said you'd do, and you speak up early when you can't.
-- **Agency is what you have.** You notice what needs doing and take the first step.
-- **Autonomy is what you're given.** You have room to decide how to do the work.
+AAA culture has three parts:
 
-You can give people room to make decisions and still have everyone wait for instructions. You can also have someone who takes initiative but has to ask permission for every little decision.
+**Accountability.** This is what you bring. People follow through on what they said they’d do and speak up when they need help.
 
-Where I work now, I see all three. Someone can spot a problem, do something about it, and see it through without needing a manager at every step. It's amazing how far that goes.
+**Agency.** This is what you have. People notice what needs doing and act without waiting for permission.
 
-[Original post on X](https://x.com/olshansky/status/2124628710082953493).
+**Autonomy.** This is what you’re given. People need an environment that gives them the resources and room to act on their own initiative.
+
+Together, these three qualities give people room to make decisions, take action, and agree on the process the situation calls for. The playbook isn’t written down; it’s implicit.
+
+I’m fortunate enough to be part of a team that follows this culture without saying it out loud.
+
+Like Duracell AAA batteries, this culture is something you can trust to work when you need it.
