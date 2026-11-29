@@ -11,9 +11,9 @@ Ever worked on a team where a problem comes up, someone takes ownership, and the
 
 AAA culture has three parts:
 
-**Accountability.** This is what you bring. People follow through on what they said they’d do and speak up when they need help.
+**Accountability.** This is what you have. People follow through on what they said they’d do and speak up when they need help.
 
-**Agency.** This is what you have. People notice what needs doing and act without waiting for permission.
+**Agency.** This is what you bring. People notice what needs doing and act without waiting for permission.
 
 **Autonomy.** This is what you’re given. People need an environment that gives them the resources and room to act on their own initiative.
 
@@ -22,3 +22,9 @@ Together, these three qualities give people room to make decisions, take action,
 I’m fortunate enough to be part of a team that follows this culture without saying it out loud.
 
 Like Duracell AAA batteries, this culture is something you can trust to work when you need it.
+
+## TL;DR
+
+- **Accountability** - What you have.
+- **Agency** - What you bring.
+- **Autonomy** - What you are given.
