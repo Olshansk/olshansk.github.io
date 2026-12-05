@@ -12,3 +12,5 @@ tags: ["TIX", "TodayIThought"]
 - Vibe Tunnel
 - Jump Desktop app
 - Meta glasses + phone call
+
+One of my favorite references: [An Introduction to Hackpacking](https://davidbieber.com/snippets/2026-10-19-intro-to-hackpacking/) by David Bieber.
