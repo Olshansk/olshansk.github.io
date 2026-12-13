@@ -72,11 +72,6 @@ unsafe = true
   # Custom date format
   DateFormat = "January 2, 2006"
 
-  # Favicon
-  favicon = "/img/favicon-32x32.png"
-  favicon16x16 = "/img/favicon-16x16.png"
-  favicon32x32 = "/img/favicon-32x32.png"
-
   # Profile mode configuration for home page
   [params.profileMode]
     enabled = true

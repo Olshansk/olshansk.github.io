@@ -24,13 +24,17 @@ Do not include other queued or discarded entries unless the request covers them.
    the complete revised prose. Do not invent edits if it is already clean.
 4. Check source links, filenames, dates, captions, and assets when present.
    Separate optional structural or substantive suggestions from corrections;
-   preserve the author's voice, claims, title, dates, tags, and assets.
+   preserve the author's voice, claims, title, tags, and assets.
 
-**Content selected for merge/publication must use `draft: false`.** The user's
-standing preference is non-draft content. Convert any selected entry's
-`draft: true` to `draft: false` before validating and merging; Hugo hides
-`draft: true`. A GitHub PR's draft/ready state is separate from this frontmatter.
-Do not change unrelated existing drafts. Inspection-only requests remain read-only.
+## Prepare publication metadata
+
+When Daniel asks to squash-merge a draft for publication, preserve its existing
+`started` date or copy its original draft date into `started: "YYYY-MM-DD"`.
+Set `date` to the day Daniel authorized publication in America/Los_Angeles,
+including the decision time and offset when known. Set `draft: false` and keep
+the filename, URL, and assets stable. Follow this workflow unless Daniel
+explicitly requests an exception. A GitHub PR's draft/ready state is separate
+from the Hugo frontmatter.
 
 ## Validate and push
 
@@ -40,8 +44,9 @@ Do not change unrelated existing drafts. Inspection-only requests remain read-on
   `.git/info/exclude`, not the shared `.gitignore`.
 - Use the Hugo version pinned in `vercel.json` and CI. Run `make test`,
   `make test_workflow`, and `git diff --check`. Build without draft/future
-  overrides and verify each selected entry's page, section listing, and feed
-  in the generated output. Entries under `content/tix/` appear in TIX
+  overrides. Verify the publication date and "Started" badge on the rendered
+  article and section listing, and the publication date in the feed.
+  Entries under `content/tix/` appear in TIX
   and its feed, not the Posts list. A future date can also hide an entry;
   report it rather than silently changing its date. Use `uv` for Python and
   keep `uv.lock` unchanged during checks.

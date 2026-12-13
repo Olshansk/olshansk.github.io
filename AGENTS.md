@@ -21,10 +21,11 @@ Project-specific instructions for AI agents working on olshansky.info.
 ### Naming Convention
 - Format: `{YYYY-MM-DD}-{slug}-{description}.{ext}`
 - Example: `2026-01-20-mad-scientists-quadrants.webp`
-- The date prefix should match the post/thought date
+- The date prefix should match the date in the post or thought's filename
 
 ### Renaming Posts/Thoughts
-When changing the date of a post or thought, update ALL of:
+Apply the publication-date workflow below in place to keep filenames, URLs,
+and asset references stable. For an explicitly requested rename, update all of:
 1. Filename: `content/{posts,thoughts}/{date}-{slug}.md`
 2. Frontmatter: `date:` field in the markdown
 3. Media files: Rename in `static/images/{posts,thoughts}/`
@@ -59,10 +60,16 @@ When changing the date of a post or thought, update ALL of:
   [close-out-tix](.agents/skills/close-out-tix/SKILL.md). Verify the selected
   posts against the local tracker, proofread, validate, squash-merge, remove
   their exact local and remote branches, and finish on updated `main`.
-- Before closing out a selected content PR for merge/publication, set its content
-  frontmatter to `draft: false` and verify the page in a normal production build.
-  Hugo `draft: true` hides content. Inspection and push-only requests do not
-  authorize merging, publication, or cleanup; leave unrelated drafts untouched.
+- When Daniel asks to squash-merge a blog or TIX draft for publication, save
+  the original start date as `started: "YYYY-MM-DD"` before setting
+  `date` to the publication decision date in America/Los_Angeles. Preserve an
+  existing `started` value or use the original draft date. Include the time
+  and offset when known. The article and listing show a small "Started" badge.
+- Set `draft: false`, keep the existing filename, URL, and assets, and verify
+  the article, listing, and feed in a normal production build. Follow this
+  publication workflow unless Daniel explicitly requests an exception.
+- Inspection and push-only requests do not authorize merging, publication,
+  or cleanup. Leave unrelated drafts untouched.
 
 ## Python (uv)
 
