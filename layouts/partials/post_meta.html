@@ -1,12 +1,8 @@
 {{- $scratch := newScratch }}
 
 {{- if not .Date.IsZero -}}
-{{- $scratch.Add "meta" (slice (printf "<time datetime=%q>%s</time>" (.Date.Format "2006-01-02T15:04:05Z07:00") (.Date | time.Format (default "January 2, 2006" site.Params.DateFormat)))) }}
-{{- end }}
-
-{{- with .Params.started -}}
-{{- $started := time.AsTime . -}}
-{{- $scratch.Add "meta" (slice (printf "<span class=\"meta-started\">Started <time datetime=%q>%s</time></span>" ($started.Format "2006-01-02") ($started.Format (default "January 2, 2006" site.Params.DateFormat)))) }}
+{{- $dateClass := cond (eq .Section "tix") " class=\"meta-published\"" "" -}}
+{{- $scratch.Add "meta" (slice (printf "<time datetime=%q%s>%s</time>" (.Date.Format "2006-01-02T15:04:05Z07:00") $dateClass (.Date | time.Format (default "January 2, 2006" site.Params.DateFormat)))) }}
 {{- end }}
 
 {{- if .Params.rating -}}
@@ -19,6 +15,11 @@
 
 {{- if (.Param "ShowWordCount") -}}
 {{- $scratch.Add "meta" (slice (printf "<span class=\"meta-word-count\">%s</span>" (i18n "words" .WordCount | default (printf "%d words" .WordCount)))) }}
+{{- end }}
+
+{{- with .Params.started -}}
+{{- $started := time.AsTime . -}}
+{{- $scratch.Add "meta" (slice (printf "<em class=\"meta-started\">Started <time datetime=%q>%s</time></em>" ($started.Format "2006-01-02") ($started.Format (default "January 2, 2006" site.Params.DateFormat)))) }}
 {{- end }}
 
 {{- if .Params.goodreads_url -}}
