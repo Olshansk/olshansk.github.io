@@ -1,6 +1,7 @@
 ---
 title: "Deciding What Isn’t Good Enough Yet"
-date: "2026-11-29"
+date: "2026-12-13T15:05:11-08:00"
+started: "2026-11-29"
 draft: false
 tags: ["TIX", "TodayIQuoted"]
 ShowToc: false
