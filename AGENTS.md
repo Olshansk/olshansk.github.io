@@ -64,7 +64,8 @@ and asset references stable. For an explicitly requested rename, update all of:
   the original start date as `started: "YYYY-MM-DD"` before setting
   `date` to the publication decision date in America/Los_Angeles. Preserve an
   existing `started` value or use the original draft date. Include the time
-  and offset when known. The article and listing show a small "Started" badge.
+  and offset when known. TIX articles and listings box the publication date
+  and show the italicized "Started" date after reading time and word count.
 - Set `draft: false`, keep the existing filename, URL, and assets, and verify
   the article, listing, and feed in a normal production build. Follow this
   publication workflow unless Daniel explicitly requests an exception.

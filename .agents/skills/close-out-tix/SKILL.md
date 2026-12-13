@@ -44,7 +44,7 @@ from the Hugo frontmatter.
   `.git/info/exclude`, not the shared `.gitignore`.
 - Use the Hugo version pinned in `vercel.json` and CI. Run `make test`,
   `make test_workflow`, and `git diff --check`. Build without draft/future
-  overrides. Verify the publication date and "Started" badge on the rendered
+  overrides. Verify the publication date and italicized "Started" date on the rendered
   article and section listing, and the publication date in the feed.
   Entries under `content/tix/` appear in TIX
   and its feed, not the Posts list. A future date can also hide an entry;
