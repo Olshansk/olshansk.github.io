@@ -45,3 +45,14 @@ Reward feels better when it’s earned.
 — Patrick Collison, [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
 
 As much as I’d hoped Elon could make the government more efficient via DOGE, its failure showed that democracy works.
+
+---
+
+> It would be like the authority of a parent, if, like that authority, its object was to prepare men for manhood; but it seeks on the contrary to keep them in perpetual childhood: it is well content that the people should rejoice, provided they think of nothing but rejoicing. For their happiness such a government willingly labors, but it chooses to be the sole agent and the only arbiter of that happiness.
+
+— Alexis de Tocqueville, quoted by Patrick Collison in [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
+
+You know how it feels like kids are growing up later these days?
+40-year-old millennials still feel like kids.
+
+AI, less labor, staying kids for longer. That’s what will lead to the downfall.
