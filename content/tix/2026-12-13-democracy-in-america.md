@@ -37,3 +37,11 @@ When we have an objective vector for a culture and make the model follow that be
 
 This is a very *WALL-E*-like perspective.
 Reward feels better when it’s earned.
+
+---
+
+> He grants that democracy is likely to be the future of governance, and he is admiring of what it has achieved in America, but he can’t avoid concerns about what it may augur (such as the unchecked and totalitarian impulses of the mob).
+
+— Patrick Collison, [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
+
+As much as I’d hoped Elon could make the government more efficient via DOGE, its failure showed that democracy works.
