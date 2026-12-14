@@ -28,3 +28,12 @@ We try to have both.
 — Patrick Collison, [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
 
 When we have an objective vector for a culture and make the model follow that behaviour, that is what we call alignment.
+
+---
+
+> Ohio’s harvests are more abundant, homes are more elegant, and people seem to be “in enjoyment of that wealth and contentment which is the reward of labor.”
+
+— Patrick Collison, [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
+
+This is a very *WALL-E*-like perspective.
+Reward feels better when it’s earned.
