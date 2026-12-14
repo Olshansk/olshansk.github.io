@@ -56,3 +56,12 @@ You know how it feels like kids are growing up later these days?
 40-year-old millennials still feel like kids.
 
 AI, less labor, staying kids for longer. That’s what will lead to the downfall.
+
+---
+
+> The will of man is not shattered, but softened, bent, and guided: men are seldom forced by it to act, but they are constantly restrained from acting: such a power does not destroy, but it prevents existence; it does not tyrannize, but it compresses, enervates, extinguishes, and stupefies a people, till each nation is reduced to be nothing better than a flock of timid and industrious animals, of which the government is the shepherd.
+
+— Alexis de Tocqueville, quoted by Patrick Collison in [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
+
+My ant colony metaphor came full circle.
+Maybe that’s why Anthropic is named ANT!?
