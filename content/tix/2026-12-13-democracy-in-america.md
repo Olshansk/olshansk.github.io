@@ -45,7 +45,10 @@ Reward feels better when it’s earned.
 — Patrick Collison, [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
 
 I’d hoped Elon could make the government more efficient through DOGE.
-Its failure showed me that democracy works.
+He couldn’t.
+
+To me, that’s democracy working.
+The same limits that kept one man from remaking the government are what keep a dictator from overthrowing democracy in North America.
 
 ---
 
@@ -57,7 +60,7 @@ You know how kids seem to grow up later these days?
 40-year-old millennials still feel like kids.
 
 AI, less labor, staying kids for longer.
-That’s what will lead to the downfall.
+That’s how we’ll lose the ability to govern ourselves.
 
 ---
 
