@@ -1,6 +1,7 @@
 ---
 title: "Democracy in America"
-date: 2026-12-13T18:36:03-0800
+date: 2026-12-13T21:21:55-08:00
+started: "2026-12-13"
 draft: false
 author: ["Patrick Collison"]
 tags: ["TIX", "TodayIRead"]
@@ -52,8 +53,8 @@ Even alignment with a single person will vary as that person changes.
 
 Vectors are different because they have both direction and magnitude.
 A vector’s magnitude is a scalar.
-By definition, scalars are constant, but vectors cause change.
-They set a direction, and a direction implies variability.
+Think of driving in a circle at a constant speed.
+Your speed stays the same, but your velocity keeps changing because you’re always changing direction.
 
 This got a little philosophical, but it made me think that if we can ever define a vector for culture in latent space, we’ll have achieved alignment.
 
