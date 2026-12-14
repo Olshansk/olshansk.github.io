@@ -33,6 +33,8 @@ style = "monokai"
 unsafe = true
 
 [params]
+  # Set to the verified Buttondown username when switching the signup forms.
+  buttondownUsername = ""
   author = "Daniel Olshansky"
   description = "Daniel Olshansky - Software Engineer, AI Developer, and Tech Blog. Posts about software development, AI, distributed systems, and technology insights."
   keywords = ["Daniel Olshansky", "Olshansky", "software engineer", "developer", "AI", "machine learning", "distributed systems", "blockchain", "technology", "tech blog", "programming"]

@@ -1,3 +1,10 @@
+{{- with site.Params.buttondownUsername }}
+<div style="text-align: center;">
+  <h4>Olshansky’s Newsletter</h4>
+  <p>Get new blog posts by email.</p>
+</div>
+{{- partial "buttondown-signup.html" . }}
+{{- else }}
 <style type="text/css">
   @import url("https://assets.mlcdn.com/fonts.css?version=1758197");
 </style>
@@ -1314,3 +1321,4 @@
     "https://assets.mailerlite.com/jsonp/1808558/forms/166107803928233822/takel"
   );
 </script>
+{{- end }}
