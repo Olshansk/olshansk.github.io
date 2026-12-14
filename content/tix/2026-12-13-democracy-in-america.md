@@ -20,3 +20,11 @@ Ant colonies and beehives don’t have culture.
 They just have order.
 
 We try to have both.
+
+---
+
+> Can we map cultural corpora to vectors in some foundation model embedding space?
+
+— Patrick Collison, [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
+
+When we have an objective vector for a culture and make the model follow that behaviour, that is what we call alignment.
