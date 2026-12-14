@@ -14,7 +14,7 @@ ShowPostNavLinks: false
 
 — Patrick Collison, [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
 
-This statement made me think about how we’d describe culture to an alien species, assuming it had a global monotonic culture.
+How would we describe culture to an alien species with a global monotonic culture?
 
 Ant colonies and beehives don’t have culture.
 They just have order.
@@ -27,7 +27,7 @@ We try to have both.
 
 — Patrick Collison, [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
 
-When we have an objective vector for a culture and make the model follow that behaviour, that is what we call alignment.
+When we have an objective vector for a culture and get a model to behave accordingly, we call that alignment.
 
 ---
 
@@ -35,7 +35,7 @@ When we have an objective vector for a culture and make the model follow that be
 
 — Patrick Collison, [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
 
-This is a very *WALL-E*-like perspective.
+This reminds me of *WALL-E*.
 Reward feels better when it’s earned.
 
 ---
@@ -44,7 +44,8 @@ Reward feels better when it’s earned.
 
 — Patrick Collison, [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
 
-As much as I’d hoped Elon could make the government more efficient via DOGE, its failure showed that democracy works.
+I’d hoped Elon could make the government more efficient through DOGE.
+Its failure showed me that democracy works.
 
 ---
 
@@ -52,10 +53,11 @@ As much as I’d hoped Elon could make the government more efficient via DOGE, i
 
 — Alexis de Tocqueville, quoted by Patrick Collison in [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
 
-You know how it feels like kids are growing up later these days?
+You know how kids seem to grow up later these days?
 40-year-old millennials still feel like kids.
 
-AI, less labor, staying kids for longer. That’s what will lead to the downfall.
+AI, less labor, staying kids for longer.
+That’s what will lead to the downfall.
 
 ---
 
@@ -64,4 +66,4 @@ AI, less labor, staying kids for longer. That’s what will lead to the downfall
 — Alexis de Tocqueville, quoted by Patrick Collison in [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
 
 My ant colony metaphor came full circle.
-Maybe that’s why Anthropic is named ANT!?
+Maybe that’s why they called it ANThropic!?
