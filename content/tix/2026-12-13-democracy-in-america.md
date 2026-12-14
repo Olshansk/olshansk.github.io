@@ -1,0 +1,22 @@
+---
+title: "Democracy in America"
+date: 2026-12-13T18:36:03-0800
+draft: false
+author: ["Patrick Collison"]
+tags: ["TIX", "TodayIRead"]
+ShowToc: false
+ShowReadingTime: false
+ShowWordCount: false
+ShowPostNavLinks: false
+---
+
+> An aversion to cultural explanations is of course understandable for all sorts of reasons: cultures are opaque, protean, and resistant to quantitative characterization.
+
+— Patrick Collison, [Democracy in America](https://patrickcollison.substack.com/p/democracy-in-america)
+
+This statement made me think about how we’d describe culture to an alien species, assuming it had a global monotonic culture.
+
+Ant colonies and beehives don’t have culture.
+They just have order.
+
+We try to have both.
