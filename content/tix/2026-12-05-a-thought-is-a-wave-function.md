@@ -20,3 +20,5 @@ He offers an analogy to clarify it for some people:
 After reading his analogy, I came up with one of my own:
 
 **A thought is a wave function. Writing is the process of collapsing it.**
+
+[Original tweet on X](https://x.com/olshansky/status/2129260546361086285)
