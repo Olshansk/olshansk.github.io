@@ -1,6 +1,6 @@
 # Rough Notes
 
-Reading notes for *Новая версия: Измени себя, не изменяя себе* by Andrey Doronichev.
+Reading notes for _Новая версия: Измени себя, не изменяя себе_ by Andrey Doronichev.
 
 Timestamps are relative to each audiobook part. Chapter headings apply to the snips beneath them. When two saved clips start at the same time, both are included.
 
