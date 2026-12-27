@@ -8,7 +8,7 @@ tags: ["blog","Philosophy","Purpose"]
 
 I listened to [Nietzsche and Eternal Recurrence (Part 3)](https://www.takeoverpod.com/episodes/friedrich-neitzsche-part-3) on Ben Wilson's *How to Take Over the World* podcast. His [episode notes](https://benwilson837604.substack.com/p/friedrich-nietzsche-part-3-how-to) cover a few ideas that made me reflect on my own life.
 
-<!-- TODO: Link my personal Snipd notes from Part 3 once the export is available. -->
+One of the clips I saved from this episode was [Your Best Moments Reveal Your Real Self](https://share.snipd.com/snip/c7fb7008-26b8-44fb-b588-56c97f2886f9) (23:13).
 
 ## Identify and master your craft
 
