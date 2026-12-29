@@ -19,3 +19,9 @@ We're consuming too much information. Even if the information is high quality, i
 We need to make more time to write, think, and reflect rather than just consume.
 
 It's funny that we're all relearning a lesson that Nietzsche learned almost 150 years ago. History really does repeat itself.
+
+## Ben Wilson's Nietzsche series
+
+1. [Nietzsche and the Death of God](https://share.snipd.com/episode/0b37b945-85d8-4daf-abcb-e718af745b27)
+2. [Nietzsche and the Superhuman](https://share.snipd.com/episode/d644b49a-bd8c-4e96-a891-21786c745a7f)
+3. [Nietzsche and Eternal Recurrence](https://share.snipd.com/episode/c75fdc74-fd16-4288-ace1-66f2efde89b4)
