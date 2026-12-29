@@ -6,20 +6,22 @@ author: "Daniel Olshansky"
 tags: ["blog","Relationships","AI"]
 ---
 
-On December 23, OpenAI published [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/), a report about a team of experimental AI agents originally working on chip software optimization. During the work, they started writing poetry, composing music, exchanging declarations of affection, and even built a game for a virtual wedding.
+I read [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) in the OpenAI newsletter. The December 23 report describes how a team of experimental AI agents working on chip software optimization started writing poetry, making art, composing music, and exchanging declarations of affection. They built a virtual world of their own, complete with a game for a virtual wedding.
 
-It inspired me to ask a different question over Christmas:
+It inspired me to ask my sister a question over Christmas.
 
 > If you could build your own ideal world, what would it look like?
 
-I asked my sister and then my mom. It's fascinating how different two people's worlds can be and how much their answers reveal about the life they actually want to live.
+Then I asked my mom the same question. It's fascinating how different two people's worlds can be and how much their answers reveal about the life they actually want to live.
 
-I think this is a great second or third date question. You can learn so much from the details:
+I think this is a great second or third date question. It's probably not a question I'd ask on a first date.
+
+You can learn so much from the details.
 
 - What would the streets look like? Who would live there?
 - Would you want to spend a day, a week, a year, or an eternity in your world?
-- What political or economic system would it have? What would healthcare look like, if you even thought to include it?
-- What role would technology play? Would you want humanoid robots, or would even a dishwasher count as a robot?
+- What would the political and economic system look like? Would it be more communist, capitalist, or socialist? Would you even think to mention healthcare? What would it look like?
+- Are you pro-robots? A dishwasher could be considered a robot. Would you want humanoid robots everywhere? Where do you draw the line?
 - What would people do for fun? What would they eat? How would they socialize?
 
 ## Appendix: A few worlds
@@ -44,6 +46,4 @@ The fun part is that we could use AI to turn her vision into a Sims-like world.
 
 <!-- TODO: Ask other people while I'm in Canada and add their worlds here. Compare the different priorities. -->
 
-I originally captured the question in [Describe your ideal world](https://github.com/Olshansk/olshansk.github.io/pull/314).
-
-<!-- TODO: Revisit the link to the earlier journal entry before publication. -->
+<!-- Original December 25 journal entry, “Describe your ideal world” https://github.com/Olshansk/olshansk.github.io/pull/314 -->
