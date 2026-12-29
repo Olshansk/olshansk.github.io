@@ -3,7 +3,7 @@ title: "The Four Axes of Compatibility"
 date: "2026-12-27"
 draft: true
 author: "Daniel Olshansky"
-tags: ["blog","Relationships","Compatibility"]
+tags: ["TIX", "TodayIFramed"]
 ---
 
 In the mid-2020s, single men in their mid-30s who aspire to build a family come from different backgrounds and have a variety of experiences.
@@ -21,12 +21,12 @@ Here are the four axes we can use to evaluate how compatible two people are.
 
 Now, imagine each of these axes as a spectrum.
 
-![Quirkiness ranges from conventional to eccentric, fanciness from casual to extravagant, intensity from laid-back to all-in, and adventurism from familiar to adventurous.](/images/posts/2026-12-27-four-axes-of-compatibility.png)
+![Quirkiness ranges from conventional to eccentric, fanciness from casual to extravagant, intensity from laid-back to all-in, and adventurism from familiar to adventurous.](/images/thoughts/2026-12-27-four-axes-of-compatibility.png)
 
 For each one, you'll end up asking yourself three questions.
 
-1. What's my personal preference? Where do I fall on this spectrum?
-2. What's my comfort level with participation? What would I be comfortable doing together?
-3. What's my level of acceptance? How do I feel about where my partner falls on this spectrum?
+1. **What's my personal preference?** Where do I fall on this spectrum?
+2. **What's my comfort level with participation?** What would I be comfortable doing together?
+3. **What's my level of acceptance?** How do I feel about where my partner falls on this spectrum?
 
 The key point is that two people don't need to align on all four axes. On any given axis, you might line up or simply be comfortable with where the other person falls. What matters is that you're close enough to support each other without holding each other back.
