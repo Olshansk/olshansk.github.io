@@ -6,20 +6,26 @@ author: "Daniel Olshansky"
 tags: ["TIX", "TodayIReflected"]
 ---
 
-> Consumers buy the product and expect support for free. Enterprises buy support and expect the product for free.
+> "Consumers buy the product and expect support for free. Enterprises buy support and expect the product for free."
 
-— A cofounder's observation, quoted by Alex Kotliarskyi in [John Is on Vacation](https://frantic.im/sales/?utm_source=frantic&utm_medium=email&utm_campaign=john-is-on-vacation-dd20).
+— From [John Is on Vacation](https://frantic.im/sales/?utm_source=frantic&utm_medium=email&utm_campaign=john-is-on-vacation-dd20) on Alex's blog ([frantic.im](https://frantic.im))
 
-I found this to be a really profound insight. It forced me to take a moment to reflect on what I've learned working closely with very large enterprises over the last few years.
+I've been working closely with enterprises lately, and I found this to be a great insight. It forced me to take a moment to reflect on some of what I've learned recently.
 
-1. **Developing versus delaying.** You can never really say no. You can only say "not now." Priorities are going to shift, and if something really is critical, you can raise it again.
+When you work with enterprises, it's about having a big toolkit and knowing which tool to use at any given time. That depends on the product you're deploying, the stage of the engagement, and the maturity of the relationship. Macro factors also play a big role in deciding where to focus your strategy before and after the sale.
 
-2. **Want versus must.** Some requirements really are a must to get from zero to one. Integrating with Microsoft Entra or another identity provider, for example, or meeting data residency and governance requirements in a highly regulated organization. But often, a requirement is a checkbox that an organization is accustomed to checking, and it can slow you down unnecessarily. A concrete example: you can build a demo, a POC, or perhaps even an MVP with approved test data before implementing complex OAuth integrations or production data residency infrastructure, provided the applicable requirements are met. You can start getting feedback on how people actually use the product.
+In fact, more books should be written on this topic! _Or maybe I just haven't read them? @chat..._
 
-3. **Product versus strategy.** Enterprises want to see a strategy and a roadmap with milestones. But at the end of the day, many of these projects fail because there's not enough focus on the actual product. There's no simple answer here. It's more of a dance than a battle: you don't say no, you help continuously reprioritize and show incremental progress.
+1. **Not no, just not now.** You can never really say "no." You can only say "not now." Priorities are going to shift, and if something really is critical, you can raise it again in the future. Sometimes you need to favor delaying over developing, even though there may be a short-term win in developing something quickly. Other times, you need to develop something quickly just to show that you can be counted on in the future. **It depends.**
 
-4. **Trust and results.** Good results without trust won't get you anywhere. Trust without results can buy you time, but it won't lead you anywhere.
+2. **Want as opposed to must.** Some requirements really are a must to get from zero to one. For example, you might need to integrate with Microsoft Entra or another identity provider, or meet data residency and governance requirements in a highly regulated organization. But often, a requirement is a checkbox that an organization is accustomed to checking, and it can slow you down unnecessarily.
 
-5. <!-- TODO: Add reflection. -->
+   As a concrete example, you can build a demo, a POC, or perhaps even an MVP with approved data before implementing complex OAuth integrations or production data residency infrastructure, provided the applicable requirements are met. You can start getting feedback and building rapport, de-risking the actual product.
 
-6. <!-- TODO: Add reflection. -->
+   Enterprises are used to talking about all the boxes that must eventually be checked. But if they hired you, it's likely they've lost their product instinct, so it's your responsibility to go against the grain while still keeping things rolling smoothly. **It is as much an art as it is a science.**
+
+3. **Product along with strategy.** Enterprises want to see a deck, a demo, a roadmap, a strategy, a plan, and milestones. At the end of the day, none of it matters if the product doesn't provide actual value. For every $$ your customer pays, they should get $$$ out. If that happens, most of the time, everything else can be ironed out.
+
+   But you can't walk into the room if the door isn't open. Even once you're inside, you can be shut out if you're sitting idle or running around too fast. You need to continuously adapt the strategy and show incremental progress on the product. **It's both a dance and a battle.**
+
+4. **Trust and results.** Trust creates space and time to achieve good results. Good results build trust. You can't get anywhere with just one. You can get really far with both. **It's a flywheel that compounds on itself.**
