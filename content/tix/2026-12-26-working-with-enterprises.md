@@ -22,7 +22,7 @@ In fact, more books should be written on this topic! _Or maybe I just haven't re
 
    As a concrete example, you can build a demo, a POC, or perhaps even an MVP with approved data before implementing complex OAuth integrations or production data residency infrastructure, provided the applicable requirements are met. You can start getting feedback and building rapport, de-risking the actual product.
 
-   Enterprises are used to talking about all the boxes that must eventually be checked. But if they hired you, it's likely they've lost their product instinct, so it's your responsibility to go against the grain while still keeping things rolling smoothly. **It is as much an art as it is a science.**
+   Enterprises are used to talking about all the boxes that must eventually be checked. But if they hired you, **it's likely they've lost their product instinct**, so it's your responsibility to go against the grain while still keeping things rolling smoothly. **It is as much an art as it is a science.**
 
 3. **Product along with strategy.** Enterprises want to see a deck, a demo, a roadmap, a strategy, a plan, and milestones. At the end of the day, none of it matters if the product doesn't provide actual value. For every $$ your customer pays, they should get $$$ out. If that happens, most of the time, everything else can be ironed out.
 
