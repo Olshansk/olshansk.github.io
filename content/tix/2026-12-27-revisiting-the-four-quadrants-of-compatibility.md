@@ -8,9 +8,9 @@ tags: ["TIX", "TodayIFramed"]
 
 In the mid-2020s, single men in their mid-30s who aspire to build a family come from different backgrounds and have a variety of experiences.
 
-One thing we all have in common is that we've overthought how we got here and why. That's not the point. The point is that, as overthinkers, we find it helpful to create frameworks and visuals to figure out what we're looking for.
+One thing we all have in common is that we've overthought how we got here and why. That's not the point. The point is that, as overthinkers, we find it helpful to create frameworks and visuals to figure out what we're looking for and why.[^goal]
 
-Here's a framework a friend shared with me that I recently revisited over a fancy dinner with my mom. Yes, I won't object to being called a mama's boy because I am one. I'm not dependent on her, but I'm close to her, I'm loyal to her, and I care deeply about her. I see her as a close friend just as much as I see her as my mom.
+Here's a framework a friend shared with me that I recently revisited over a fancy dinner with my mom.[^mom]
 
 ## The Four Axes of Compatibility
 
@@ -34,3 +34,7 @@ For each one, you'll end up asking yourself three questions.
 3. **What's my level of acceptance?** How do I feel about where my partner falls on this spectrum?
 
 The key point is that two people don't need to align on all four axes. On any given axis, you might line up or simply be comfortable with where the other person falls. **What matters is that you're close enough to support each other without holding each other back.**
+
+[^goal]: One of my goals is to find someone I'm so in love with that my kids will find it embarrassing.
+
+[^mom]: Yes, I won't object to being called a mama's boy because I am one. I'm not dependent on her, but I'm close to her, I'm loyal to her, and I care deeply about her. I see her as a close friend just as much as I see her as my mom.
