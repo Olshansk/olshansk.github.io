@@ -16,14 +16,14 @@ Here's a framework a friend shared with me that I recently revisited over a fanc
 
 Here are the four axes we can use to evaluate how compatible two people are.
 
-- **Quirkiness:** Being playful, unconventional, and comfortable making silly jokes.
-- **Fanciness:** Appreciating the finer things in life, enjoying dressing up and going to fancy events, and leaning toward higher-quality (and pricier) things.
-- **Intensity:** Taking one's work, hobbies, and activities very seriously. Being driven and investing both time and effort in personal and professional growth.
-- **Adventurism:** Seeking out new experiences, exploring new places, and being willing to step outside one's comfort zone.
+- **Quirkiness:** Being playful, unconventional, and comfortable making silly jokes around each other.
+- **Fanciness:** Appreciating the finer things in life, enjoying dressing up, going to fancy events, and leaning towards things in the same price/quality range.
+- **Intensity:** Taking one's work, hobbies, and activities very seriously. Being driven and investing both time and effort in personal and professional growth to the same degree.
+- **Adventurism:** Seeking out new experiences, exploring new places, being willing to step outside one's comfort zone, and having similar levels of spontaneity.
 
 Now, imagine each of these axes as a spectrum.
 
-![Quirkiness ranges from conventional to eccentric, fanciness from casual to extravagant, intensity from laid-back to all-in, and adventurism from familiar to adventurous.](/images/thoughts/2026-12-27-four-axes-of-compatibility.png)
+![Quirkiness ranges from conventional to eccentric, fanciness from casual to extravagant, intensity from laid-back to all-in, and adventurism from homebody to ultra spontaneous.](/images/thoughts/2026-12-27-four-axes-of-compatibility.png)
 
 ## The Three Questions of Adaptability
 
