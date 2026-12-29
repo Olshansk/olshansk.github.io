@@ -1,7 +1,8 @@
 ---
 title: "Working with Enterprises"
-date: "2026-12-26"
-draft: true
+date: "2026-12-28T19:09:25-08:00"
+started: "2026-12-26"
+draft: false
 author: "Daniel Olshansky"
 tags: ["TIX", "TodayIReflected"]
 ---
