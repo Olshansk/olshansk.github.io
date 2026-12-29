@@ -20,4 +20,20 @@ Of course, a laugh, a nod, or a moment of silence does not tell us exactly what 
 
 This could extend well beyond musicals: stand-up comedy, improv, talks, presentations, or even product demos. What used to require a whole project to build could now start with a few phones, an audio track, timestamps, and a multimodal model.
 
+## Making art with AI
+
+I was thinking about a related idea when I [posted this on X](https://x.com/olshansky/status/2137757941604184119) on December 29:
+
+> For centuries, writing a novel has largely been a one-person endeavor.
+>
+> Making a film can involve hundreds of people, years of production, enormous budgets, and endless negotiations over IP rights.
+>
+> AI-enabled tools are going to change that.
+>
+> Imagine @nealstephenson  bringing Snow Crash to life himself, or @Dan_Simmoz doing the same with Hyperion.
+>
+> The future is bright.
+
+These are two sides of the same opportunity. AI can lower the barrier to creating art, but it can also lower the barrier to getting meaningful feedback on that art while it's being developed. A writer or director could try more ideas, see how audiences respond, and iterate without needing to assemble a huge production team for every experiment.
+
 <!-- TODO: Explore a simple opt-in prototype and compare the model's observations against feedback that audience members choose to provide. -->
