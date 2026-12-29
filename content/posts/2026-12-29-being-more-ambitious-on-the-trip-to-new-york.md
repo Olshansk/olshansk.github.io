@@ -20,3 +20,9 @@ Creating a Google Photos album was part of it. But the website puts the photos i
 I could have used AI to plan my trip faster or organize my photos more efficiently. Instead, I got to experience more of New York and create something new to share with my family.
 
 **Being more ambitious isn't only about doing what you already do faster or better. It's about reconsidering what you can do in the first place.**
+
+## Things I learnt / discovered
+
+- **[Bechdel test](https://dykestowatchoutfor.com/the-rule/).** A simple test of representation in movies and other stories: do at least two women speak to each other about a subject other than a man?
+- **[El Niño](https://www.noaa.gov/understanding-el-nino).** A recurring climate pattern involving warmer-than-usual ocean temperatures in the central and eastern tropical Pacific, which can affect weather around the world.
+- **Critical thinking: reading, writing, and decision making.** We're removing labor, not work. The shape of labor is changing: calculating by hand, populating spreadsheets, etc. Reasoning, judgment, tradeoffs, and making decisions have always been the hard part. That hasn't changed.
