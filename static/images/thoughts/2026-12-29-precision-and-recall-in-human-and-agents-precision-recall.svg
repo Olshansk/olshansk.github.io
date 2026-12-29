@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 630" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Precision and recall: false positives versus missed relevant items</title>
+  <desc id="desc">Illustrative precision-recall plot with recall on the horizontal axis and precision on the vertical axis. A conservative system has 45 percent recall and 90 percent precision, a broad system has 90 percent recall and 60 percent precision, and a better system has 90 percent recall and 90 percent precision. The lower-right region highlights the combination of high recall and low precision, where false positives can accumulate.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#64748b"/></marker>
+    <marker id="greenarrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#166534"/></marker>
+  </defs>
+  <rect width="1000" height="630" rx="20" fill="#ffffff"/>
+  <text x="42" y="49" font-size="30" font-weight="700" fill="#0f172a">Precision vs. recall</text>
+  <text x="42" y="78" font-size="17" fill="#475569">Illustrative operating points — not measured humans or agents</text>
+
+  <!-- Plot spans x=120…660 and y=112…492; the scales run from 0 to 100%. -->
+  <rect x="120" y="112" width="540" height="380" fill="#f8fafc"/>
+  <rect x="120" y="112" width="270" height="95" fill="#edf4ff"/>
+  <rect x="390" y="112" width="270" height="95" fill="#edf9ef"/>
+  <rect x="120" y="207" width="540" height="285" fill="#fff4f2"/>
+  <rect x="390" y="207" width="270" height="285" fill="#ffefed"/>
+  <rect x="390" y="302" width="270" height="190" fill="#fee4e2"/>
+  <g stroke="#cbd5e1" stroke-width="1">
+    <path d="M120 112H660 M120 207H660 M120 302H660 M120 397H660 M120 492H660"/>
+    <path d="M120 112V492 M255 112V492 M390 112V492 M525 112V492 M660 112V492"/>
+  </g>
+  <path d="M120 105V492H670" stroke="#1e293b" stroke-width="2.5" fill="none"/>
+  <g fill="#475569" font-size="15">
+    <text x="105" y="117" text-anchor="end">100%</text>
+    <text x="105" y="212" text-anchor="end">75%</text>
+    <text x="105" y="307" text-anchor="end">50%</text>
+    <text x="105" y="402" text-anchor="end">25%</text>
+    <text x="105" y="497" text-anchor="end">0%</text>
+    <text x="120" y="515" text-anchor="middle">0%</text>
+    <text x="255" y="515" text-anchor="middle">25%</text>
+    <text x="390" y="515" text-anchor="middle">50%</text>
+    <text x="525" y="515" text-anchor="middle">75%</text>
+    <text x="660" y="515" text-anchor="middle">100%</text>
+  </g>
+  <text transform="translate(38 302) rotate(-90)" font-size="21" font-weight="700" fill="#0f172a" text-anchor="middle">Precision = TP / (TP + FP)</text>
+  <text x="390" y="550" font-size="21" font-weight="700" fill="#0f172a" text-anchor="middle">Recall = TP / (TP + FN)</text>
+  <text x="138" y="137" font-size="16" font-weight="700" fill="#1d4ed8">Missed relevant items</text>
+  <text x="411" y="137" font-size="16" font-weight="700" fill="#166534">More complete, more correct</text>
+  <text x="148" y="464" font-size="16" font-weight="700" fill="#9f1239">Low precision + low recall</text>
+  <text x="412" y="460" font-size="16" font-weight="700" fill="#9f1239">False-positive-heavy region</text>
+  <text x="412" y="481" font-size="14" fill="#9f1239">Below 50% precision: FP &gt; TP</text>
+
+  <!-- Points: A=(45%,90%), B=(90%,60%), C=(90%,90%). -->
+  <path d="M363 150 Q475 155 606 264" fill="none" stroke="#64748b" stroke-width="2.6" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+  <text x="434" y="198" font-size="15" fill="#475569" transform="rotate(25 434 198)">Relax the threshold</text>
+  <path d="M606 252V159" stroke="#166534" stroke-width="2.7" stroke-dasharray="6 5" marker-end="url(#greenarrow)"/>
+  <circle cx="363" cy="150" r="10" fill="#2563eb" stroke="#fff" stroke-width="3"/>
+  <circle cx="606" cy="264" r="11" fill="#dc2626" stroke="#fff" stroke-width="3"/>
+  <circle cx="606" cy="150" r="10" fill="#15803d" stroke="#fff" stroke-width="3"/>
+  <g font-size="17" font-weight="700">
+    <text x="347" y="179" fill="#1d4ed8">A</text>
+    <text x="615" y="286" fill="#b91c1c">B</text>
+    <text x="623" y="173" fill="#166534">C</text>
+  </g>
+  <text x="410" y="326" font-size="14" fill="#9f1239">Low precision: many returned</text>
+  <text x="410" y="344" font-size="14" fill="#9f1239">items are wrong or irrelevant</text>
+
+  <rect x="692" y="112" width="274" height="380" rx="14" fill="#f1f5f9"/>
+  <text x="714" y="143" font-size="16" font-weight="700" fill="#0f172a">100 relevant items in scope</text>
+  <g font-size="17" font-weight="700">
+    <circle cx="721" cy="174" r="7" fill="#2563eb"/><text x="738" y="180" fill="#1d4ed8">A  Conservative</text>
+    <circle cx="721" cy="278" r="7" fill="#dc2626"/><text x="738" y="284" fill="#b91c1c">B  Broad retrieval</text>
+    <circle cx="721" cy="382" r="7" fill="#15803d"/><text x="738" y="388" fill="#166534">C  Better system</text>
+  </g>
+  <g font-size="16" fill="#334155">
+    <text x="714" y="205">Recall 45% · Precision 90%</text>
+    <text x="714" y="230">45 TP · 5 FP · 55 FN</text>
+    <path d="M714 246H944" stroke="#cbd5e1"/>
+    <text x="714" y="309">Recall 90% · Precision 60%</text>
+    <text x="714" y="334" fill="#b91c1c" font-weight="700">90 TP · 60 FP · 10 FN</text>
+    <path d="M714 350H944" stroke="#cbd5e1"/>
+    <text x="714" y="413">Recall 90% · Precision 90%</text>
+    <text x="714" y="438">90 TP · 10 FP · 10 FN</text>
+  </g>
+  <text x="42" y="589" font-size="16" fill="#475569">TP: true positive · FP: false positive · FN: false negative. 1 − precision = fraction of returned items that are false.</text>
+  <text x="42" y="612" font-size="15" fill="#64748b">A and B illustrate a possible threshold tradeoff; C represents better discrimination, not a universal human–agent ranking.</text>
+</svg>
