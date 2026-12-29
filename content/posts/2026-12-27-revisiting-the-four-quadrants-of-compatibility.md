@@ -1,20 +1,32 @@
 ---
-title: "Revisiting the Four Quadrants of Compatibility"
+title: "The Four Axes of Compatibility"
 date: "2026-12-27"
 draft: true
 author: "Daniel Olshansky"
 tags: ["blog","Relationships","Compatibility"]
 ---
 
-I wanted to revisit a way I've been thinking about compatibility in relationships: four quadrants that represent different parts of someone's personality and the kind of life they enjoy.
+In the mid-2020s, single men in their mid-30s who aspire to build a family come from different backgrounds and have a variety of experiences.
 
-- **Quirkiness:** Being silly, playful, unconventional, and comfortable doing things just for fun.
-- **Fanciness:** Appreciating nice experiences, dressing up, and enjoying the finer things in life.
-- **Professionalism:** Taking one's work seriously, being driven, and investing in personal and professional growth.
+One thing we all have in common is that we've overthought how we got here and why. That's not the point. The point is that, as overthinkers, we find it helpful to create frameworks and visuals to figure out what we're looking for.
+
+Here's a framework a friend shared with me that I recently revisited over a fancy dinner with my mom. Yes, I won't object to being called a mama's boy because I am one. I'm not dependent on her, but I'm close to her, I'm loyal to her, and I care deeply about her. I see her as a close friend just as much as I see her as my mom.
+
+Here are the four axes we can use to evaluate how compatible two people are.
+
+- **Quirkiness:** Being playful, unconventional, and comfortable making silly jokes.
+- **Fanciness:** Appreciating the finer things in life, enjoying dressing up and going to fancy events, and leaning toward higher-quality (and pricier) things.
+- **Intensity:** Taking one's work, hobbies, and activities very seriously. Being driven and investing both time and effort in personal and professional growth.
 - **Adventurism:** Seeking out new experiences, exploring new places, and being willing to step outside one's comfort zone.
 
-The more overlap two people have across these quadrants, the more compatible I think they are.
+Now, imagine each of these axes as a spectrum.
 
-That doesn't mean two people need to be the same or enjoy every one of the same things. The overlap I'm interested in is whether each person has room to express that part of themselves without the other person holding them back. For example, you don't need to share every adventure, but you should be comfortable with your partner's desire to have adventures.
+![Quirkiness ranges from conventional to eccentric, fanciness from casual to extravagant, intensity from laid-back to all-in, and adventurism from familiar to adventurous.](/images/posts/2026-12-27-four-axes-of-compatibility.png)
 
-<!-- TODO: Expand on what overlap means in each quadrant, and add examples from my own experience. -->
+For each one, you'll end up asking yourself three questions.
+
+1. What's my personal preference? Where do I fall on this spectrum?
+2. What's my comfort level with participation? What would I be comfortable doing together?
+3. What's my level of acceptance? How do I feel about where my partner falls on this spectrum?
+
+The key point is that two people don't need to align on all four axes. On any given axis, you might line up or simply be comfortable with where the other person falls. What matters is that you're close enough to support each other without holding each other back.
