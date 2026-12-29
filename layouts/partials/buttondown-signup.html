@@ -1,0 +1,51 @@
+<div
+  style="
+    margin: 40px auto 20px auto;
+    max-width: 400px;
+    text-align: center;
+    padding: 0 20px;
+  "
+>
+  <form
+    action="https://buttondown.com/api/emails/embed-subscribe/{{ . }}"
+    method="post"
+    target="_blank"
+    rel="noopener"
+    style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;"
+  >
+    <input
+      type="email"
+      name="email"
+      aria-label="Email address"
+      autocomplete="email"
+      placeholder="Your email address"
+      required
+      style="
+        flex: 1;
+        min-width: 200px;
+        padding: 10px;
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        background: var(--theme);
+        color: var(--primary);
+        font-size: 14px;
+      "
+    />
+    <input type="hidden" name="embed" value="1" />
+    <button
+      type="submit"
+      style="
+        padding: 10px 20px;
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        background: var(--primary);
+        color: var(--theme);
+        font-weight: 600;
+        font-size: 14px;
+        cursor: pointer;
+      "
+    >
+      Subscribe
+    </button>
+  </form>
+</div>

@@ -1,6 +1,9 @@
 {{- if not (.Param "hideFooter") }}
 
 {{- if .IsHome }}
+{{- with site.Params.buttondownUsername }}
+{{- partial "buttondown-signup.html" . }}
+{{- else }}
 <div
   style="
     margin: 40px auto 20px auto;
@@ -51,6 +54,7 @@
     </button>
   </form>
 </div>
+{{- end }}
 {{- end }}
 
 <footer class="footer">
