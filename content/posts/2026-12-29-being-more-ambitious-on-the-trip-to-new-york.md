@@ -5,7 +5,7 @@ draft: false
 tags: ["blog"]
 ---
 
-In [2026 in LLMs (so far)](https://simonwillison.net/2026/Sep/27/2026-in-llms-so-far/), Simon Willison talks about changing his New Year's resolution. Instead of trying to take on fewer projects, he decided to **be more ambitious**.
+In [AI-enhanced development makes me more ambitious with my projects](https://simonwillison.net/2023/Mar/27/ai-enhanced-development/), Simon Willison describes how AI makes projects worthwhile that he previously wouldn't have started. Three years later, in [2026 in LLMs (so far)](https://simonwillison.net/2026/Sep/27/2026-in-llms-so-far/), he revisited his New Year's resolution: instead of trying to take on fewer projects, he decided to **be more ambitious**.
 
 I've been thinking about what that actually means outside of software engineering.
 
