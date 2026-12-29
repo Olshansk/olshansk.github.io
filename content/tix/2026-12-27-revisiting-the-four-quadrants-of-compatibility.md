@@ -24,7 +24,7 @@ Here are the four axes we can use to evaluate how compatible two people are.
 
 Now, imagine each of these axes as a spectrum.
 
-![Quirkiness ranges from conventional to eccentric, fanciness from casual to extravagant, intensity from laid-back to all-in, and adventurism from homebody to ultra spontaneous.](/images/thoughts/2026-12-27-four-axes-of-compatibility.png)
+<img src="/images/thoughts/2026-12-27-four-axes-of-compatibility.png" alt="Quirkiness ranges from conventional to eccentric, fanciness from casual to extravagant, intensity from laid-back to all-in, and adventurism from homebody to ultra spontaneous." width="1920" height="954" style="max-width: 100%; height: auto; margin-inline: auto; transform: none;" />
 
 ## The Three Questions of Adaptability
 
