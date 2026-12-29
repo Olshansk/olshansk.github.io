@@ -1,7 +1,8 @@
 ---
 title: "Relationship Compatibility: Four Axes & Three Questions"
-date: "2026-12-27"
-draft: true
+date: "2026-12-28T19:09:25-08:00"
+started: "2026-12-27"
+draft: false
 author: "Daniel Olshansky"
 tags: ["TIX", "TodayIFramed"]
 ---
