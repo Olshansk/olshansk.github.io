@@ -26,6 +26,10 @@ In fact, more books should be written on this topic! _Or maybe I just haven't re
 
 3. **Product along with strategy.** Enterprises want to see a deck, a demo, a roadmap, a strategy, a plan, and milestones. At the end of the day, none of it matters if the product doesn't provide actual value. For every $$ your customer pays, they should get $$$ out. If that happens, most of the time, everything else can be ironed out.
 
-   But you can't walk into the room if the door isn't open. Even once you're inside, you can be shut out if you're sitting idle or running around too fast. You need to continuously adapt the strategy and show incremental progress on the product. **It's both a dance and a battle.**
+   A good strategy gets you in the room. A good product keeps you there.
+
+   Move too slowly and you lose their confidence. Move too quickly and you lose their alignment. You need to continuously adapt the strategy while demonstrating incremental progress on the product.
+
+   **It's both a dance and a battle.**
 
 4. **Trust and results.** Trust creates space and time to achieve good results. Good results build trust. You can't get anywhere with just one. You can get really far with both. **It's a flywheel that compounds on itself.**
