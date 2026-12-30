@@ -3,7 +3,7 @@ title: "Triple-A Culture"
 date: "2026-11-19T06:45:00-08:00"
 draft: false
 author: "Daniel Olshansky"
-tags: ["TIX", "TodayIIdeated"]
+tags: ["TIX", "TII", "TodayIIdeated"]
 source: "https://x.com/olshansky/status/2124628710082953493"
 ---
 

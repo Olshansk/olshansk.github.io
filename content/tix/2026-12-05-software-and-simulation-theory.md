@@ -4,7 +4,7 @@ date: "2026-12-13T15:04:23-08:00"
 started: "2026-12-05"
 draft: false
 author: "Daniel Olshansky"
-tags: ["TIX", "TodayIObserved"]
+tags: ["TIX", "TIO", "TodayIObserved"]
 ---
 
 ## Is taste all that remains?

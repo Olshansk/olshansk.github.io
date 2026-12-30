@@ -3,7 +3,7 @@ title: "Spreadsheet Wizards and Software Engineers"
 date: "2026-12-06"
 draft: false
 author: "Daniel Olshansky"
-tags: ["TIX", "TodayIThought"]
+tags: ["TIX", "TIT", "TodayIThought"]
 ---
 
 There are far more people using Excel today than there ever were human calculators.

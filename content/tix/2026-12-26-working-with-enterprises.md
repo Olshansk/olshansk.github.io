@@ -4,7 +4,7 @@ date: "2026-12-28T19:09:25-08:00"
 started: "2026-12-26"
 draft: false
 author: "Daniel Olshansky"
-tags: ["TIX", "TodayIReflected"]
+tags: ["TIX", "TIRf", "TodayIReflected"]
 ---
 
 > "Consumers buy the product and expect support for free. Enterprises buy support and expect the product for free."

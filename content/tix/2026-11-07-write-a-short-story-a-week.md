@@ -2,7 +2,7 @@
 title: "Write a short story a week"
 date: "2026-11-07"
 draft: false
-tags: ["TIX", "TodayIQuoted"]
+tags: ["TIX", "TIQ", "TodayIQuoted"]
 ShowToc: false
 ShowReadingTime: false
 ShowWordCount: false

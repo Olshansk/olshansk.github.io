@@ -3,7 +3,7 @@ title: "A Thought Is a Wave Function"
 date: "2026-12-05"
 draft: false
 author: "Daniel Olshansky"
-tags: ["TIX", "TodayIThought"]
+tags: ["TIX", "TIT", "TodayIThought"]
 source: "https://x.com/olshansky/status/2129260546361086285"
 ---
 

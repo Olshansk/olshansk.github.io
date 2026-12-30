@@ -2,7 +2,7 @@
 title: "The Courage to Simplify"
 date: "2026-12-12"
 draft: false
-tags: ["TIX", "TodayIQuoted"]
+tags: ["TIX", "TIQ", "TodayIQuoted"]
 ShowToc: false
 ShowReadingTime: false
 ShowWordCount: false
