@@ -1,5 +1,5 @@
 ---
-title: 'Review of "We are entering the software singularity" by "Boris Cherny"'
+title: 'How big were they at $1T?'
 date: 2026-12-23
 draft: false
 author: ["Boris Cherny"]
@@ -7,71 +7,150 @@ tags: ["TIX", "TodayIRead"]
 ShowToc: false
 ---
 
-*This is a reflection from reading the original article ["We are entering the software singularity"](https://borischerny.com/ai/2026/12/21/software-singularity.html) by Boris Cherny. My annotated reading of it is available [here](/pdfs/2026-12-23-software-singularity-annotated.pdf).*
+*This post started as a reflection on [“We are entering the software singularity”](https://borischerny.com/ai/2026/12/21/software-singularity.html) by Boris Cherny. You can find my annotated copy [here](/pdfs/2026-12-23-software-singularity-annotated.pdf).*
 
-## My reflection
+As I was reading it, I got curious about how big companies were when they hit a $1T market cap.
 
-## Page 1
+I remember when a [unicorn](https://en.wikipedia.org/wiki/Unicorn_(finance)), a private company valued at $1B, was a “mythical creature.”
+[Aileen Lee coined the term in 2013](https://techcrunch.com/2013/11/02/welcome-to-the-unicorn-club/).
+I also remember Apple and Amazon battling it out in 2018 to see which would be the first U.S. company to hit $1T.
 
-*No highlights or handwritten notes.*
+Nowadays, there’s a new club in town.
+I’d call them “Titans.”
+Even individuals have crossed the $1T mark.
+Take Elon Musk, give or take $100B.
 
-## Page 2
+## How many engineers does it take to get to $1T?
 
-> "transaction cost: the overhead between what a person wants and a machine doing it."
+> “At Anthropic, the output of one product engineer is what the output of 10-100 engineers used to be a couple of years ago [...]. What took hundreds of engineers several years now takes a handful of engineers a few months.”
 
-* Machine code → high-level → prompts
-* Transaction cost ⇒ what is the cost of attention?
-* Memory → human calculators → Excel
-* We still managed to get to the moon, but how are we not able to get simple things working ⇒ we’re rushing too much
+I did some back-of-the-envelope math.
+Anthropic is a $1T company with somewhere between 5,000 and 10,000 employees.
+If everyone were a 10x engineer, that would be the equivalent of 50,000 to 100,000 engineers.
 
-## Page 3
+How does that compare with the headcounts of other companies when they hit $1T?
 
-* What an amazing stat from [unclear] [arrow to the circled “1,200 people”]
-* I’d love to see the # of AI researchers in 2010.
+Here’s what I had Codex put together.
 
-> "At Anthropic, the output of one product engineer is what the output of 10-100 engineers used to be a couple of years ago,"
+[![Employees and annual revenue at $1T. Apple had 123,000 employees, Meta had 58,600 and Anthropic had about 5,300. OpenAI is shown at its private valuation.](/images/tix/2026-12-23-software-singularity-chart/first-trillion.png)](/images/tix/2026-12-23-software-singularity-chart/)
 
-## Page 4
+<details>
+<summary>About the chart and the data</summary>
 
-> "In March I shipped a bug that made Claude forgetful for two weeks,"
+Codex generated this chart, and I didn’t verify the data by hand.
+It doesn’t distinguish contractors from full-time employees or engineers from everyone else.
+I wanted a rough sense of how big these companies were, in revenue and headcount, when they crossed the Titan threshold.
 
-> "Opus 4.6 still missed it, and Opus 4.7, released ten weeks later, caught it."
+[Explore the chart and sources](/images/tix/2026-12-23-software-singularity-chart/) · [Download the data](/images/tix/2026-12-23-software-singularity-chart/first-trillion.csv)
 
-* [Brace joining both passages] This is making me think of exponentials.
-* Humans cannot comprehend it.
-* Apple was the first $T company less than 10 years ago.
+</details>
 
-## Page 5
+On paper, that puts Anthropic in the same ballpark as Meta and Tesla.
+But Boris is talking about what one product engineer can get done, and I’m counting everyone on payroll.
 
-> "one or two engineers own products and features that previously would have required dozens or hundreds of engineers."
+So what’s actually getting cheaper for that one engineer?
 
-> "In a growing number of domains, we have to keep finding harder problems to give the model."
+## Dimensions of transaction cost
 
-> "As building software hits less friction, the time it takes to complete work is collapsing."
+> “transaction cost: the overhead between what a person wants and a machine doing it.”
 
-> "What took hundreds of engineers several years now takes a handful of engineers a few months."
+This made me think of a point I made about the evolution of human calculators.
 
-> "it still requires significant human effort to steer the model to produce the correct code and"
+We used to do the math in our heads.
+We got the abacus.
+We developed mathematical notation and methods for working things out on paper.
+Then came digital calculators, graphing calculators, and Excel.
 
-* Why are some things still hard? Why do they take time? Methodology is key. Attention is scarce. Focus is hard. Defining what you want is non trivial. Product engineering is “easy” when we’re rebuilding existing products or compounding.
-* Doing a zero-to-one, in ambiguity, is still difficult.
+**Transaction costs** come in all shapes and sizes.
 
-## Page 6
+- The effort it takes to get the result you want
+- The time and attention you lose switching contexts
+- The invisible cost of friction when something is hard enough that, over time, you stop trying
 
-> "It is becoming harder to see ahead."
+Sometimes you pay up front.
+Other times you take on debt.
+There’s a time and a place for both.
 
-* No one knows where things are going.
+You can accumulate debt in different parts of your life, too.
+I think about technical debt, financial debt, and what I’m borrowing against when I sacrifice my health or simplicity.
 
-> "I am increasingly finding that most of the work it takes to build software is no longer the coding; rather, it is articulating what should be built: the product problem, the high level system design, the process for verifying assumptions."
+## Hidden bugs
 
-* **Start with this quote** [arrow to the boxed passage]
+Sometimes I pay for the time I saved writing code when I have to debug it.
 
-> "I also think about explaining to my grandfather – a programmer in the 60’s and 70’s – how prompting now makes it possible for non-engineers to write the software of their choosing in the blink of an eye."
+> “In March I shipped a bug that made Claude forgetful for two weeks [...]. Opus 4.6 still missed it, and Opus 4.7, released ten weeks later, caught it.”
 
-* I wish my CS prof grandparents were still around to discuss this.
+Sometimes I feel like we make a big deal out of bugs caused by hallucinations, which I’m seeing a lot less often, or bugs we’ve never seen before.
 
-## Page 7
+At the very least, I’m seeing a lot fewer bugs caused by referencing the wrong variable, constant, or function.
 
-> "by the time we can imagine it,"
+With higher-level programming languages, we moved away from bugs caused by using the wrong register.
+With LLMs, I’m seeing the same thing happen with references to the wrong object.
 
-* By the time we can **articulate** it.
+Any of these bugs can have major consequences.
+It’s still our responsibility to build the guardrails, processes, and tools to observe, catch, and fix them.
+
+## Exponential intelligence
+
+What caught my attention was how little time passed between those two model releases.
+Ten weeks.
+
+> “It is becoming harder to see ahead.”
+
+It feels like technology has entered its fog of war era.
+
+If you’ve ever played a game where fog of war was a core mechanic, you know the feeling.
+It wasn’t scary.
+It was exhilarating.
+It’s part of the fun.
+You still proceed with caution and make calculated moves.
+
+> “[...] one or two engineers own products and features that previously would have required dozens or hundreds of engineers.”
+>
+> [...]
+>
+> “In a growing number of domains, we have to keep finding harder problems to give the model.”
+>
+> [...]
+>
+> “As building software hits less friction, the time it takes to complete work is collapsing.”
+
+## Clarity of thought & sight
+
+The faster I can build something, the more I feel the need to write.
+
+I’ve started using my [reMarkable](https://remarkable.com) tablet to read and annotate blog posts by hand.
+I need to get away from screens, write by hand, and occasionally write a reflection like this one.
+
+Sometimes I vibe an infographic like the one above.
+Other times I need to draw it out on a whiteboard or in [Excalidraw](https://excalidraw.com).
+
+**I remember what I produce, not what I consume.**
+
+I’m writing this to force myself to slow down, reflect on what I’ve read, and clarify my thinking.
+In a world where everything can be done quickly, there’s value in slowing down.
+
+> “I am increasingly finding that most of the work it takes to build software is no longer the coding; rather, it is articulating what should be built [...]”
+
+> “In some cases, it still requires significant human effort to steer the model to produce the correct code [...]”
+
+Why are some things still hard?
+Why do they take time?
+
+Methodology is key.
+Attention is scarce.
+Focus is hard.
+Defining what you want is nontrivial.
+
+Product engineering is “easy” when we’re rebuilding existing products or compounding.
+Going from zero to one, with all that ambiguity, is still difficult.
+
+## Imagine, articulate, build
+
+Here’s how Boris put it.
+
+> “[...] by the time we can **imagine it**, we can simply **build it**.”
+
+I agree, with one small edit.
+
+By the time we can **articulate** it, we can simply **build it**.
