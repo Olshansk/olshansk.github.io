@@ -123,17 +123,12 @@ Other times I need to draw it out on a whiteboard or in [Excalidraw](https://exc
 I’m writing this to force myself to slow down, reflect on what I’ve read, and clarify my thinking.
 In a world where everything can be done quickly, there’s value in slowing down.
 
-> “I am increasingly finding that most of the work it takes to build software is no longer the coding; rather, it is articulating what should be built […]”
-
-> “In some cases, it still requires significant human effort to steer the model to produce the correct code […]”
+> “I am increasingly finding that most of the work it takes to build software is no longer the coding; rather, it is articulating what should be built […] In some cases, it still requires significant human effort to steer the model to produce the correct code […]”
 
 Why are some things still hard?
 Why do they take time?
 
-Methodology is key.
-Attention is scarce.
-Focus is hard.
-Defining what you want is nontrivial.
+**Methodology is key. Attention is scarce. Focus is hard. Defining what you want is nontrivial.**
 
 Product engineering is “easy” when we’re rebuilding existing products or compounding.
 Going from zero to one, with all that ambiguity, is still difficult.
