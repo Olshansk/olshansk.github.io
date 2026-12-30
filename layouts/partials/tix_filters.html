@@ -1,0 +1,50 @@
+{{- $active := . -}}
+{{- $pinned := site.Data.tix.pinned -}}
+{{- $labels := dict "TIX" "All" "TIQ" "Quotes" "TIB" "Blogs" "TIT" "Thoughts" -}}
+{{- $archive := site.GetPage "/tix" -}}
+<nav class="tix-filters" aria-label="Filter writing">
+  <div class="tix-pins">
+    {{- range $code := $pinned }}
+      {{- $page := $archive }}
+      {{- if ne $code "TIX" }}{{ $page = site.GetPage (printf "/tags/%s" (lower $code)) }}{{ end }}
+      {{- if and $page $page.RegularPages }}
+        <a href="{{ $page.RelPermalink }}" {{ if eq $active $code }}aria-current="page"{{ end }}>
+          <b>{{ $code }}</b>
+          <small>{{ index $labels $code }}<span> · {{ len (where $page.RegularPages "Section" "tix") }}</span></small>
+        </a>
+      {{- end }}
+    {{- end }}
+  </div>
+  {{- $more := slice }}
+  {{- range $code, $name := site.Data.tix.actions }}
+    {{- if not (in $pinned $code) }}
+      {{- with site.GetPage (printf "/tags/%s" (lower $code)) }}
+        {{- if .RegularPages }}{{ $more = $more | append (dict "code" $code "name" $name "page" .) }}{{ end }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+  {{- with $more }}
+  <details class="tix-more">
+    <summary>
+      {{- if in $pinned $active }}More tags{{ else }}<strong>{{ $active }} · {{ index site.Data.tix.actions $active }}</strong>{{ end -}}
+    </summary>
+    <div class="tix-drawer">
+      {{- if gt (len .) 12 }}
+      <input hidden type="search" aria-label="Find a tag" placeholder="Find a tag by acronym or name" autocomplete="off">
+      {{- end }}
+      <div class="tix-grid">
+        {{- range sort . "name" }}
+        <a href="{{ .page.RelPermalink }}" data-term="{{ lower .code }} {{ lower .name }}" {{ if eq $active .code }}aria-current="page"{{ end }}>
+          <b class="entry-badge entry-badge-{{ partial "entry_type.html" .name }}">{{ .code }}</b>
+          <span>{{ strings.TrimPrefix "TodayI" .name }}</span>
+          <small>{{ len (where .page.RegularPages "Section" "tix") }}</small>
+        </a>
+        {{- end }}
+      </div>
+      <p hidden role="status">No matching tags. <button type="button">Clear search</button></p>
+    </div>
+  </details>
+  {{- $script := resources.Get "js/tix.js" | minify | fingerprint }}
+  <script src="{{ $script.RelPermalink }}" defer></script>
+  {{- end }}
+</nav>

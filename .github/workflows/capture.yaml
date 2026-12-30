@@ -10,13 +10,17 @@ on:
       - "scripts/add_quote.py"
       - "scripts/add_tix.py"
       - "scripts/capture_markdown.py"
-      - "tests/test_captures.py"
-      - "tests/test_reading.py"
-      - "tests/test_content_pr.py"
+      - "tests/**"
+      - "data/tix.json"
+      - "scripts/tix_tags.py"
+      - "scripts/migrate_writing.py"
       - "scripts/content_pr.py"
       - "content/posts/**"
-      - "templates/post.md"
+      - "content/thoughts/**"
+      - "templates/llms_intro.md"
+      - "assets/js/tix.js"
       - "content/tix/**"
+      - "content/tags/**"
       - "templates/reading.md"
       - "scripts/create_content.sh"
       - "layouts/**"
@@ -40,7 +44,7 @@ jobs:
     env:
       # Must match the HUGO_VERSION in vercel.json so CI builds what production builds.
       # >=0.141.0 is required for the built-in `x` shortcode used in
-      # content/posts/2026-03-27-tip-to-talk.md.
+      # content/tix/2026-03-27-tip-to-talk.md.
       HUGO_VERSION: 0.150.0
     steps:
       - name: Install Hugo CLI

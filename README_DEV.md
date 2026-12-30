@@ -99,31 +99,34 @@ These checks also run as part of `make test` and CI.
 
 ## Today I X
 
-The blog lives at `/posts/`; Today I X lives at `/tix/`. X is a placeholder for
-anything worth capturing: something read, quoted, found, or thought about.
-Each section shows one RSS link. Entries display a type badge above the title
-and separate, smaller monospace date, reading time, and word-count metadata.
+- **One archive** at `/tix/` includes blogs, thoughts, quotes and every other individual entry.
+- **Previous and Next** follow the full archive order on every TIX entry, including quotes and readings.
+  The first and last entries link to their one neighbor.
+- **Four pinned filters** show all entries (TIX), quotes (TIQ), blogs (TIB) and thoughts (TIT).
+  More tags lists the remaining published actions.
+- **Three stored tags** identify each entry, e.g. `["TIX", "TIT", "TodayIThought"]`.
+  The two action badges filter the archive. Keep subjects in `topics`.
+- **Buttondown signup** appears above the footer on every page, directly below the profile buttons on the homepage.
+  TIX and its filtered archives also offer signup above the filters.
+  Buttondown forms stay out of Markdown exports and feeds.
 
-Every TIX entry uses exactly two tags: `TIX`, then one CamelCase `TodayI…`
-action. Store the values without `#`; listing badges and article tag links render
-it (e.g. `#TIX #TodayIRead` or `#TIX #TodayIIdeated`). Use `TodayIQuoted` for
-quotes and `TodayIFound` for discoveries. Tags are the classification source;
-do not add duplicate `TIR`, `Today I Read`, `quote`, or `excerpt` tags, or
-`capture_kind`/`entry_type` fields. Blog tags are unchanged.
+[The action registry](data/tix.json) supplies codes, full names and pinned order to both Hugo and the capture tools.
+Add a unique code and full name there before introducing a new action.
+Never reassign an existing code. For example, Tweeted uses TITw because Thought uses TIT.
 
-This replaces the former `/reading/` section and URLs. The older quote and
-ideas logs remain at `/quotes/` and `/ideas/`, using the same classification
-contract. Only the TIX section owns `/tix/`.
+| Contents | RSS |
+|---|---|
+| Everything published, including reviews and running logs | `/index.xml` |
+| Individual writing entries | `/tix/index.xml` |
+| Blogs | `/tags/todayiblogged/index.xml` |
+| Thoughts | `/tags/todayithought/index.xml` |
+| Quotes | `/tags/todayiquoted/index.xml` |
+| Reading notes and excerpts | `/tags/todayiread/index.xml` |
 
-| Content | RSS | Tags |
-|---|---|---|
-| Everything published | `/index.xml` | All tags |
-| Blog | `/posts/index.xml` | `blog` |
-| Today I X entries | `/tix/index.xml` | `TIX`, plus the action |
-| All TIX content, including legacy logs | `/tags/tix/index.xml` | `TIX` |
-| Quotes, including the legacy log | `/tags/todayiquoted/index.xml` | `TIX`, `TodayIQuoted` |
-| Reading notes and excerpts | `/tags/todayiread/index.xml` | `TIX`, `TodayIRead` |
-| Ideas, including the legacy log | `/tags/todayiideated/index.xml` | `TIX`, `TodayIIdeated` |
+Retire the old writing routes and feeds without redirects.
+Keep the standalone quotes and ideas logs separate.
+When migrating, check that the full archive and each filtered feed contain exactly the expected published entries, with original prose, dates, sources and assets intact.
+One dated source yields one article. Drafts stay out of production.
 
 Each new capture target creates its own branch from `origin/main`, commits only its entry, runs capture tests and a production Hugo build, and opens a custom draft PR.
 Requires authenticated `gh`, Git push access, Hugo, and uv.
@@ -152,8 +155,33 @@ make new_excerpt TITLE="An excerpt worth keeping" BODY_FILE=/absolute/path/excer
 Dates default to the current day in America/Los_Angeles; pass `DATE` explicitly when capturing another day.
 Quotes and excerpts preserve the supplied text as blockquotes with linked attribution and source author metadata.
 Do not add commentary unless requested.
-Existing `new_post`, `new_reading`, and `add_quote` targets remain local helpers without automatic PR creation.
+Use `new_reading` for a local template. The `add_quote` and `add_tix` helpers update the standalone logs.
+Use any registered code for the generic command.
+
+```bash
+make new_tix ACTION=TIT TITLE="A thought" TEXT="Complete text" DATE=2026-10-17
+```
+
+**Resuming an existing draft**
+
+1. Update the selected draft branch against main and review any conflicts.
+2. Preview `make migrate_draft FILE="content/posts/my-draft.md"`. Older two-tag TIX files can also be upgraded in place.
+3. Repeat with `APPLY=1` to write the converted file. Check its diff, attribution, links, date and draft flag.
+4. Run `make test` and `make test_workflow` before updating that draft PR.
+
+Hugo produces `/llms.txt` and `/llms-full.txt` on each build from published pages. Run `make llms` to inspect them in `public/`.
+
 When an agent invokes a PR target, attach the returned PR URL to the chat.
+
+**Verification**
+
+- `make test` compares the published articles with the filters, feeds, metadata and local links.
+- The Saving Human Intelligence fixture pins the reviewed July blog to the original Markdown hash. Update that fixture only when intentionally editing the source.
+- For the optional browser replay, use Node with Playwright and Chrome installed. Start Hugo on loopback and pass its origin as the first argument. The replay intercepts signup requests, including a failure and retry. Set `TIX_SCREENSHOTS` to a temporary directory to capture the layouts.
+
+```bash
+node tests/replay_tix.cjs http://127.0.0.1:4188
+```
 
 ## Resources
 

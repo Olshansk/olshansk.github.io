@@ -12,6 +12,7 @@
 {{- /* Social Meta Tags */ -}}
 {{- partial "social-meta.html" . -}}
 
+{{ if hugo.IsProduction }}
 {{- /* One Dollar Stats Analytics */ -}}
 <script
   defer
@@ -24,3 +25,4 @@
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
+{{ end }}

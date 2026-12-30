@@ -3,7 +3,7 @@ title: "Warr-ning Buffett: A Bad Joke"
 date: "2026-12-06"
 draft: false
 author: "Daniel Olshansky"
-tags: ["TIX", "TodayIJoke"]
+tags: ["TIX", "TIJ", "TodayIJoke"]
 ---
 
 [Warren Buffett died on December 1](https://www.berkshirehathaway.com/dec0126.pdf). He was a mentor from afar, a hero, and an oracle.

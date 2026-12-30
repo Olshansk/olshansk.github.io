@@ -3,7 +3,7 @@ title: "What requirements can you have later?"
 date: "2026-11-03T12:00:00-08:00"
 draft: false
 author: "Daniel Olshansky"
-tags: ["TIX", "TodayIRead"]
+tags: ["TIX", "TIR", "TodayIRead"]
 source: "https://www.seangoedecke.com/what-requirements-dont-you-have/"
 source_author: "Sean Goedecke"
 ---

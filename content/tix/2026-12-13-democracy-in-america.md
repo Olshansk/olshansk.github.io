@@ -4,11 +4,10 @@ date: 2026-12-13T21:21:55-08:00
 started: "2026-12-13"
 draft: false
 author: ["Patrick Collison"]
-tags: ["TIX", "TodayIRead"]
+tags: ["TIX", "TIR", "TodayIRead"]
 ShowToc: false
 ShowReadingTime: false
 ShowWordCount: false
-ShowPostNavLinks: false
 ---
 
 Patrick Collison is a modern-day Warren Buffett.

@@ -42,7 +42,7 @@ Rahul Goel, Peter Thiel, Elon Musk, Dharmesh Shah, Tobias Lütke, John Carmack, 
 ### Writing
 
 - [Substack Posts](https://olshansky.substack.com): Newsletter and highly edited long-form writing
-- [Substack Notes](https://olshansky.substack.com/notes): Reshares and thoughts of things I read
+- [Substack Notes](https://substack.com/@olshansky/notes): Reshares and thoughts of things I read
 - [Medium](https://olshansky.medium.com): Technical articles and thoughts
 
 ### Social & Professional

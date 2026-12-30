@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "caseId": "tix-saving-human-intelligence",
+  "path": "/tix/2026-07-05-saving-human-intelligence/",
+  "tags": ["TIX", "TIB", "TodayIBlogged"],
+  "topics": ["ai", "learning", "human-potential"],
+  "visibleIn": ["TIX", "TIB"],
+  "absentFrom": ["TIT", "TIQ"],
+  "feedMembership": ["/index.xml", "/tix/index.xml", "/tags/todayiblogged/index.xml"],
+  "articleCount": 1,
+  "signupForms": 1,
+  "oldPathStatus": 404
+}

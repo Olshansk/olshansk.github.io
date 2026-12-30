@@ -46,8 +46,7 @@ from the Hugo frontmatter.
   `make test_workflow`, and `git diff --check`. Build without draft/future
   overrides. Verify the publication date and italicized "Started" date on the rendered
   article and section listing, and the publication date in the feed.
-  Entries under `content/tix/` appear in TIX
-  and its feed, not the Posts list. A future date can also hide an entry;
+  Confirm the entry appears in TIX, its action filter and both feeds. A future date can also hide an entry;
   report it rather than silently changing its date. Use `uv` for Python and
   keep `uv.lock` unchanged during checks.
 - Commit only the approved changes. Push with an explicit local-source to
@@ -108,4 +107,8 @@ A queued merge is still pending and does not permit cleanup.
 
 ## TIX classification
 
-Follow `AGENTS.md`: each TIX entry uses `TIX` and one CamelCase action tag (e.g. `TodayIRead` or `TodayIIdeated`), stored without `#` and displayed with it. Remove redundant or abbreviated classifications before close-out.
+Check the selected branch against current main before publication.
+For an unmigrated draft, preview `make migrate_draft FILE="<path>"`, review the destination and rerun with `APPLY=1`.
+Require an entry under `content/tix/` with three tags in registry order, e.g. `["TIX", "TIR", "TodayIRead"]`.
+Check `topics`, links, dates, assets and attribution against the source.
+Keep unrelated drafts untouched.

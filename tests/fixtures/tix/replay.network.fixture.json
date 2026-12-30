@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "caseId": "tix-saving-human-intelligence",
+  "kind": "network",
+  "adapter": "offline-submit",
+  "source": "synthetic",
+  "inputs": [
+    {"ms": 200, "email": "invalid", "expectedRequests": 0},
+    {"ms": 500, "email": "reader@example.com", "expectedRequests": 1, "stubStatus": 503},
+    {"ms": 1100, "email": "reader@example.com", "expectedRequests": 2, "stubStatus": 200}
+  ]
+}

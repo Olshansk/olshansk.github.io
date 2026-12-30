@@ -4,8 +4,8 @@
 
 echo "🔧 Starting Medium URL extraction and post fixes..."
 
-POSTS_DIR="/Users/olshansky/workspace/olshansk.github.io/content/posts"
-MEDIUM_EXPORTS_DIR="/Users/olshansky/workspace/olshansk.github.io/exports_2025_09_13/medium/posts"
+POSTS_DIR="$(dirname "$0")/content/tix"
+MEDIUM_EXPORTS_DIR="$(dirname "$0")/migration_scripts/exports_2025_09_13/medium/posts"
 
 # Count posts without medium_url
 posts_without_url=$(grep -L "medium_url:" "$POSTS_DIR"/*.md | wc -l | tr -d ' ')
@@ -29,6 +29,7 @@ for html_file in "$MEDIUM_EXPORTS_DIR"/*.html; do
     if [ ! -z "$canonical_url" ] && [ ! -z "$html_title" ]; then
         # Find matching markdown file by title similarity
         for md_file in "$POSTS_DIR"/*.md; do
+            grep -q '^tags: \["TIX", "TIB",' "$md_file" || continue
             md_title=$(grep "^title:" "$md_file" | sed 's/title: "\(.*\)"/\1/')
 
             # Simple title matching (you might want to make this more sophisticated)

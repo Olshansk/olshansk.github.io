@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "caseId": "tix-saving-human-intelligence",
+  "kind": "computer-use",
+  "adapter": "browser-actions",
+  "source": "synthetic",
+  "inputs": [
+    {"ms": 0, "action": "home"},
+    {"ms": 200, "action": "profile-tix"},
+    {"ms": 400, "action": "filter-blogs"},
+    {"ms": 600, "action": "open-article"},
+    {"ms": 850, "action": "scroll-end"},
+    {"ms": 1100, "action": "back"}
+  ]
+}

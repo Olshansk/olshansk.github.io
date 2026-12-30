@@ -1,11 +1,6 @@
 {{ $title := .Title }}
-{{ $author := "Daniel Olshansky" }}
-{{ if eq .Section "tix" }}
-  {{ $author = "" }}
-  {{ with .Params.author }}
-    {{ if reflect.IsSlice . }}{{ $author = delimit . ", " }}{{ else }}{{ $author = . }}{{ end }}
-  {{ end }}
-{{ end }}
+{{ $author := .Params.author | default site.Params.author }}
+{{ if reflect.IsSlice $author }}{{ $author = delimit $author ", " }}{{ end }}
 {{ if .IsHome }}
   {{ $title = "Daniel Olshansky - Software Engineer, AI Developer, Tech Blog" }}
 {{ else if .Title }}
@@ -45,19 +40,9 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="{{ if $image }}summary_large_image{{ else }}summary{{ end }}">
 <meta name="twitter:site" content="@{{ .Site.Params.social.twitter }}">
-{{ if ne .Section "tix" }}<meta name="twitter:creator" content="@{{ .Site.Params.social.twitter }}">{{ end }}
+{{ if eq $author site.Params.author }}<meta name="twitter:creator" content="@{{ .Site.Params.social.twitter }}">{{ end }}
 <meta name="twitter:title" content="{{ $title }}">
 <meta name="twitter:description" content="{{ $description }}">
 {{ with $image }}
 <meta name="twitter:image" content="{{ . }}">
-{{ end }}
-
-<!-- Additional meta tags for SEO -->
-<link rel="canonical" href="{{ .Permalink }}">
-<meta name="author" content="{{ $author }}">
-<meta name="description" content="{{ $description }}">
-{{ with .Params.keywords }}
-<meta name="keywords" content="{{ delimit . ", " }}">
-{{ else }}
-<meta name="keywords" content="{{ delimit .Site.Params.keywords ", " }}">
 {{ end }}

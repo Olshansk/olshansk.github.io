@@ -53,6 +53,8 @@ unsafe = true
   hideFooter = false
   ShowFullTextinRSS = false
 
+  mainSections = ["tix"]
+
   # Enable search
   [params.fuseOpts]
     isCaseSensitive = false
@@ -61,17 +63,7 @@ unsafe = true
     distance = 1000
     threshold = 0.4
     minMatchCharLength = 0
-    keys = ["title", "permalink", "summary", "content"]
-
-  # Home page configuration
-  mainSections = ["posts"]
-
-  # Color scheme
-  defaultTheme = "dark"
-  disableThemeToggle = false
-
-  # Custom date format
-  DateFormat = "January 2, 2006"
+    keys = ["title", "tags", "topics", "permalink", "summary", "content"]
 
   # Profile mode configuration for home page
   [params.profileMode]
@@ -84,26 +76,23 @@ unsafe = true
     imageTitle = "Daniel Olshansky"
 
     [[params.profileMode.buttons]]
-      name = "Resume"
-      url = "/pdfs/DanielOlshanskyResume.pdf"
-    [[params.profileMode.buttons]]
-      name = "Writing"
-      url = "posts"
-    [[params.profileMode.buttons]]
-      name = "TIX"
-      url = "tix"
-    [[params.profileMode.buttons]]
-      name = "Books"
-      url = "book"
+      name = "TIX (Blog)"
+      url = "/tix/"
     [[params.profileMode.buttons]]
       name = "Movies"
       url = "movie"
+    [[params.profileMode.buttons]]
+      name = "Books"
+      url = "book"
     [[params.profileMode.buttons]]
       name = "Shows"
       url = "tv"
     [[params.profileMode.buttons]]
       name = "Podcasts"
       url = "https://olshansky.notion.site/768504560fd54cdaa7e24b6c3f31a21e"
+    [[params.profileMode.buttons]]
+      name = "Resume"
+      url = "/pdfs/DanielOlshanskyResume.pdf"
 
   # Social Icons
   [[params.socialIcons]]
@@ -136,8 +125,20 @@ unsafe = true
 
 # Search page
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
+  home = ["HTML", "RSS", "JSON", "LLMs", "LLMsFull"]
   page = ["HTML", "Markdown"]
+
+[outputFormats.LLMs]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.LLMsFull]
+  mediaType = "text/plain"
+  baseName = "llms-full"
+  isPlainText = true
+  notAlternative = true
 
 [mediaTypes."text/markdown"]
   suffixes = ["md"]
@@ -160,19 +161,14 @@ unsafe = true
   url = "/about/"
 
 [[menu.main]]
-  name = "Blog"
+  name = "TIX (Blog)"
   weight = 2
-  url = "/posts/"
+  url = "/tix/"
 
 [[menu.main]]
   name = "Books"
   weight = 3
   url = "/book/"
-
-[[menu.main]]
-  name = "TIX"
-  weight = 7
-  url = "/tix/"
 
 [[menu.main]]
   name = "Movies"

@@ -72,6 +72,7 @@ Otherwise, keep structure intact.
 
 - Preserve all existing formatting
 - Respect frontmatter, markdown, and platform constraints exactly
+- Preserve TIX action tags, topics, verbatim quotes, excerpts, and source attribution
 - Do not introduce new headers, bullets, emojis, or images unless requested
 
 **Internal heuristic:** Make it truer, not safer. Cleaner, not louder.

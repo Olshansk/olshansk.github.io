@@ -1,5 +1,5 @@
 {{- define "main" }}
-{{- $isWriting := in (slice "posts" "tix") .Section }}
+{{- $isWriting := eq .Section "tix" }}
 
 <article class="post-single{{ if $isWriting }} writing-page{{ end }}">
   <header class="post-header post-header-with-copy-markdown">
@@ -47,9 +47,6 @@
       <li><a href="{{ .Permalink }}">{{ if in $.Params.tags "TIX" }}#{{ end }}{{ .LinkTitle }}</a></li>
       {{- end }}
     </ul>
-    {{- if (.Param "ShowPostNavLinks") }}
-    {{- partial "post_nav_links.html" . }}
-    {{- end }}
     {{- if (and site.Params.ShowShareButtons (ne .Params.disableShare true)) }}
     {{- partial "share_icons.html" . -}}
     {{- end }}
@@ -59,5 +56,9 @@
   {{- partial "comments.html" . }}
   {{- end }}
 </article>
+
+{{- if $isWriting }}
+  {{ partial "post_nav_links.html" . }}
+{{- end }}
 
 {{- end }}{{/* end main */}}
