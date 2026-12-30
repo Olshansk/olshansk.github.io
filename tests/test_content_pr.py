@@ -14,15 +14,15 @@ from tix_tags import ACTIONS
 def test_make_new_tix_forwards_raw_text_and_action(tmp_path):
     """Stub uv so the Make interface cannot submit a draft PR."""
     stub = tmp_path / "uv"
-    stub.write_text('#!/bin/sh\nprintf "%s\\n" "$@" "$ACTION" "$TITLE" "$TEXT"\n')
+    stub.write_text('#!/bin/sh\nprintf "%s\\n" "$@" "$ACTION" "$TITLE" "$TEXT" > capture-args\n')
     stub.chmod(0o755)
-    result = subprocess.run(
+    subprocess.run(
         ["make", "-f", str(content_pr.ROOT / "Makefile"), "new_tix", "ACTION=TIT",
          "TITLE=Costs $20", "TEXT=I spent $200."],
         cwd=tmp_path, env={**os.environ, "PATH": f"{tmp_path}:{os.environ['PATH']}"},
         check=True, capture_output=True, text=True,
     )
-    assert result.stdout.splitlines() == [
+    assert (tmp_path / "capture-args").read_text().splitlines() == [
         "run", "python", "scripts/content_pr.py", "tix", "TIT", "Costs $20", "I spent $200.",
     ]
 
