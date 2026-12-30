@@ -6,7 +6,7 @@ import re
 import xml.etree.ElementTree as ET
 from collections import defaultdict
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 import pytest
 
@@ -147,13 +147,22 @@ def test_archive_controls_and_metadata(site):
                 assert 'class="meta-started"' in view
 
 
-def test_adjacent_posts_follow_the_article(site):
-    page = (site / "tix/2026-12-26-working-with-enterprises/index.html").read_text()
-    nav = page.split('<nav class="writing-nav"', 1)[1].split("</nav>", 1)[0]
-    assert page.index("</article>") < page.index(nav) < page.index("</main>")
-    links = re.findall(r'<a href="(/tix/[^"]+)" rel="(prev|next)">', nav)
-    assert [rel for _, rel in links] == ["prev", "next"]
-    assert links[0][0] != links[1][0]
+def test_every_entry_links_to_its_neighbors_in_archive_order(site):
+    listing = (site / "tix/index.html").read_text()
+    urls = re.findall(r'class="entry-link"[^>]*href="([^"]+)"', listing)
+    paths = [urlsplit(url).path for url in urls]
+    assert set(paths) == feed(site, "tix")
+    for i, path in enumerate(paths):
+        page = (site / unquote(path.strip("/")) / "index.html").read_text()
+        nav = re.findall(r'<nav class="writing-nav".*?</nav>', page, re.S)
+        assert len(nav) == 1, path
+        assert page.index("</article>") < page.index(nav[0]) < page.index("</main>"), path
+        expected = []
+        if i > 0:
+            expected.append((paths[i - 1], "prev"))
+        if i + 1 < len(paths):
+            expected.append((paths[i + 1], "next"))
+        assert re.findall(r'<a href="([^"]+)" rel="(prev|next)">', nav[0]) == expected, path
 
 
 def test_signup_above_footer_and_archive_filters_only(site):

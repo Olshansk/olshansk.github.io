@@ -7,7 +7,6 @@ tags: ["TIX", "TIR", "TodayIRead"]
 ShowToc: false
 ShowReadingTime: false
 ShowWordCount: false
-ShowPostNavLinks: false
 ---
 
 > This acceleration makes human attention the bottleneck for agent output. Even among non-technical employees, reading all the output of their Claude agents would take half their work week. In response, employees turn to “meta-work,” of building visibility tools and monitoring agent pipelines.

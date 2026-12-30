@@ -6,7 +6,6 @@ tags: ["TIX", "TIQ", "TodayIQuoted"]
 ShowToc: false
 ShowReadingTime: false
 ShowWordCount: false
-ShowPostNavLinks: false
 author: ["Adapted from Chuang Tzu"]
 ---
 

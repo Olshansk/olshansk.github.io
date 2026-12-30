@@ -8,7 +8,6 @@ tags: ["TIX", "TIR", "TodayIRead"]
 ShowToc: false
 ShowReadingTime: false
 ShowWordCount: false
-ShowPostNavLinks: false
 ---
 
 Patrick Collison is a modern-day Warren Buffett.

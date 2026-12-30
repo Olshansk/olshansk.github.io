@@ -57,7 +57,7 @@
   {{- end }}
 </article>
 
-{{- if .Param "ShowPostNavLinks" }}
+{{- if $isWriting }}
   {{ partial "post_nav_links.html" . }}
 {{- end }}
 

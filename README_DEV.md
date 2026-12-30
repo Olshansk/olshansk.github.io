@@ -100,6 +100,8 @@ These checks also run as part of `make test` and CI.
 ## Today I X
 
 - **One archive** at `/tix/` includes blogs, thoughts, quotes and every other individual entry.
+- **Previous and Next** follow the full archive order on every TIX entry, including quotes and readings.
+  The first and last entries link to their one neighbor.
 - **Four pinned filters** show all entries (TIX), quotes (TIQ), blogs (TIB) and thoughts (TIT).
   More tags lists the remaining published actions.
 - **Three stored tags** identify each entry, e.g. `["TIX", "TIT", "TodayIThought"]`.

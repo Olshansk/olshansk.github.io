@@ -101,6 +101,7 @@ def test_new_entries_appear_in_normal_production_build(tmp_path):
         action = ACTIONS[code]
         assert f'>#{code}<' in page
         assert f'>#{action}<' in page
+        assert 'id="adjacent-posts"' in page
         items = ET.parse(destination / f"tags/{action.lower()}/index.xml").findall("./channel/item")
         assert len(items) == 1
         assert items[0].findtext("link").endswith(f"/tix/{path.stem}/")

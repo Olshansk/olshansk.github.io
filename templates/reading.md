@@ -6,7 +6,6 @@ tags: ["TIX", "TIR", "TodayIRead"]
 ShowToc: false
 ShowReadingTime: false
 ShowWordCount: false
-ShowPostNavLinks: false
 ---
 
 <!-- Add the exact excerpt as a blockquote, followed by linked source attribution.

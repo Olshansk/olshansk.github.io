@@ -51,7 +51,7 @@ def build_entry(kind: str, values: dict[str, str]) -> tuple[Path, str]:
         raise ValueError("SOURCE must be an absolute HTTP(S) URL")
     fields = {"title": title, "date": day, "draft": False, "tags": tags}
     if code in {"TIQ", "TIR"}:
-        fields.update(ShowToc=False, ShowReadingTime=False, ShowWordCount=False, ShowPostNavLinks=False)
+        fields.update(ShowToc=False, ShowReadingTime=False, ShowWordCount=False)
         # An empty source author must not inherit the site's curator as attribution.
         fields["author"] = [author]
         body = "\n".join("> " + line if line else ">" for line in body.split("\n"))
