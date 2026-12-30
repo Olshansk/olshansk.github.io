@@ -291,10 +291,11 @@ function paired(){
  const height=v=>605-182*Math.log10(v/4);
  let s='<svg class="plot" role="group" aria-label="Employees and annual revenue by date of first trillion" viewBox="0 0 1480 858">';
  s+=label(10,34,'●  Employees',23,green,700,'start')+label(1470,34,'Annual revenue (USD)  ■',23,orange,700,'end');
- let yearIndex=0;
+ for(let k=1;k<order.length;k+=2){
+   s+='<rect x="'+(89+62*k)+'" y="61" width="62" height="721" fill="#eaf2f0"/>';
+ }
  for(const year of new Set(order.map(i=>rows[i][1].slice(0,4)))){
    const group=order.filter(i=>rows[i][1].startsWith(year)),left=89+62*order.indexOf(group[0]),w=62*group.length;
-   if(yearIndex++%2)s+='<rect x="'+left+'" y="61" width="'+w+'" height="771" fill="#f1f5f4"/>';
    s+=label(left+w/2,807,year,17,ink,700)+line(left+4,784,left+w-4,784,'#829893');
  }
  for(let v of [5,10,20,50,100,200,500,1000,2000]){
@@ -305,7 +306,7 @@ function paired(){
    const [name,d,e,r]=rows[i],x=120+62*k,a=height(e/1000),b=height(r),priv=i===20;
    const date=new Date(d+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'}).replace('Sept','Sep');
    s+='<g class="pair" tabindex="0" role="button" aria-label="'+marked(name)+', '+d+', '+approx(name)+e+' employees, '+approx(name)+'$'+r+' billion revenue" data-id="'+i+'">';
-   s+='<rect class="lane" x="'+(x-30)+'" y="61" width="60" height="721" fill="'+(priv?'#f0e4f3':'transparent')+'"/>';
+   s+='<rect class="lane" x="'+(x-30)+'" y="61" width="60" height="721" fill="transparent"/>';
    s+=line(x,76,x,630,'#c5cfca','stroke-dasharray="2 5"');
    const offset=Math.abs(a-b)<20?9:0;
    s+='<circle cx="'+(x-offset)+'" cy="'+a+'" r="7.5" fill="'+green+'" stroke="#fff" stroke-width="1.6"/><rect x="'+(x+offset-7)+'" y="'+(b-7)+'" width="14" height="14" rx="1" fill="'+orange+'" stroke="#fff" stroke-width="1.6"/>';

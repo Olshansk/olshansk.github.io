@@ -10,28 +10,22 @@ TocOpen: false
 
 *This post started as a reflection on [“We are entering the software singularity”](https://borischerny.com/ai/2026/12/21/software-singularity.html) by Boris Cherny. You can find my annotated copy [here](/pdfs/2026-12-23-software-singularity-annotated.pdf).*
 
-As I was reading it, I got curious about how big companies were when they hit a $1T market cap.
+As I was reading through Boris’s post, my mind wandered in different directions. It turned into an exploration of *Titans*, as well as the value of slowing down and writing by hand. In the age of 10x engineers, I got curious about how big other companies were when they hit a $1T market cap.
 
 I remember when a [unicorn](https://en.wikipedia.org/wiki/Unicorn_(finance)), a private company valued at $1B, was a “*mythical creature*.”
-[Aileen Lee coined the term in 2013](https://techcrunch.com/2013/11/02/welcome-to-the-unicorn-club/).
-I also remember Apple and Amazon battling it out in 2018 to see which would be the first U.S. company to hit $1T.
+[Aileen Lee coined the term in 2013](https://techcrunch.com/2013/11/02/welcome-to-the-unicorn-club/). I also remember Apple and Amazon battling it out in 2018 to see which would be the first U.S. company to hit $1T.
 
-Nowadays, there’s a new club in town.
-I’d call them “*Titans*.”
-Even individuals have crossed the $1T mark.
-Take Elon Musk, give or take $100B.
+Nowadays, there’s a new club in town. I’d call them “*Titans*” surpassing $1T. Even individuals like Elon Musk have crossed the $1T mark, give or take $100B.
 
 ## How many engineers does it take to get to $1T?
 
 > “At Anthropic, the output of one product engineer is what the output of 10-100 engineers used to be a couple of years ago […]. What took hundreds of engineers several years now takes a handful of engineers a few months.”
 
-I did some back-of-the-envelope math.
-Anthropic is a $1T company with somewhere between 5,000 and 10,000 employees.
-If everyone were a 10x engineer, that would be the equivalent of 50,000 to 100,000 engineers.
+If you do a bit of back-of-the-envelope math, Anthropic is a $1T company with somewhere between 5,000 and 10,000 employees. If everyone were a _10x employee_, that would be the equivalent of 50,000 to 100,000 individuals.
 
 How does that compare with the headcounts of other companies when they hit $1T?
 
-Here’s what I had Codex put together.
+Here’s what Chat put together for me:
 
 <details style="background: var(--code-bg); border-radius: 6px; padding: 0 14px; font-size: 0.9em; line-height: 1.55; margin-bottom: 8px;">
 <summary style="cursor: pointer; padding: 10px 0; font-weight: 600; color: var(--writing-accent);">About the infographic</summary>
