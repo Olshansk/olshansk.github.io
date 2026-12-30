@@ -7,6 +7,8 @@ tags: ["TIX", "TodayIRead"]
 ShowToc: false
 ---
 
+*This is a reflection from reading the original article ["We are entering the software singularity"](https://borischerny.com/ai/2026/12/21/software-singularity.html) by Boris Cherny. My annotated reading of it is available [here](/pdfs/2026-12-23-software-singularity-annotated.pdf).*
+
 ## My reflection
 
 ## Page 1
@@ -73,8 +75,3 @@ ShowToc: false
 > "by the time we can imagine it,"
 
 * By the time we can **articulate** it.
-
-## References
-
-- [My annotated PDF](/pdfs/2026-12-23-software-singularity-annotated.pdf)
-- [Original article](https://borischerny.com/ai/2026/12/21/software-singularity.html)
