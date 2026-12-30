@@ -1,14 +1,17 @@
 ---
-title: "Reading Will Larson’s Blog"
-date: "2026-12-23"
+title: "Reading a few of Will Larson's recent blogs"
+date: "2026-12-30T09:38:28-08:00"
+started: "2026-12-23"
 draft: false
 author: ["Will Larson"]
-tags: ["TIX", "TodayIRead"]
+tags: ["TIX", "TIR", "TodayIRead"]
 ShowToc: false
 ShowReadingTime: false
 ShowWordCount: false
 ShowPostNavLinks: false
 ---
+
+*[Will Larson’s blog, Irrational Exuberance](https://lethain.com/)*
 
 ## [2026 in Review](https://lethain.com/2026-in-review/)
 
@@ -33,7 +36,7 @@ I generally agree with Will on scale, alignment, and judgment. Nothing new for m
 
 That’s dangerous advice. Twitter’s become crucial for keeping up with tech, but there’s a lot of noise to filter out.
 
-I love this one.
+I love this next one.
 
 > “The two most important pieces are not skipping steps (don’t try to scale before you have judgment)”
 
@@ -41,7 +44,7 @@ We already want to skip steps. AI makes it that much harder to resist.
 
 **Attention is all you need.**
 
-The scarcer our attention gets, the more important it is to practice reading and writing. Will does both. What’s missing from his advice is to practice them.
+The scarcer our attention gets, the more important it is to practice reading and writing. Will does both, but he doesn’t explicitly recommend practicing either.
 
 Try writing an RFC by hand. Every time I write one myself, from start to finish, I come away with a much clearer idea of what I’m proposing.
 
@@ -53,6 +56,4 @@ This is the part I wanted to save.
 
 > Every ten years or so, everything we know will change, and we’ll be forced to either retire or relearn how to operate. It’s not easy, but if you want to be successful over not a ten-year but a forty-year timeframe, you have to look at these as a rare gift: much of the board will be swept clean, we get to reimagine our professional identities, and then start again.
 
-— Will Larson, [Everything that hasn't changed](https://lethain.com/everything-that-hasnt-changed/)
-
-<!-- TODO: Add my reflection, if any, on professional reinvention. -->
+— Will Larson, [Everything That Hasn’t Changed](https://lethain.com/everything-that-hasnt-changed/)
