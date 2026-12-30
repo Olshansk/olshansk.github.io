@@ -1,7 +1,18 @@
 {{- if not (.Param "hideFooter") }}
 
-{{- with site.Params.buttondownUsername }}
-{{- partial "buttondown-signup.html" . }}
+{{- if site.Params.buttondownUsername }}
+<div class="footer-signup{{ if .IsHome }} home-signup{{ end }}">
+  {{- if .IsHome }}
+  <h2>
+    <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <rect x="2" y="4.5" width="20" height="15" rx="2.5"/>
+      <path d="m3 6 9 7 9-7"/>
+    </svg>
+    Get new posts by email
+  </h2>
+  {{- end }}
+  {{ partial "buttondown-signup.html" "Subscribe by email" }}
+</div>
 {{- end }}
 
 <footer class="footer">

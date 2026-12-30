@@ -1,0 +1,84 @@
+.buttondown-signup {
+  display: flex;
+  gap: 8px;
+}
+.buttondown-signup input[type="email"],
+.buttondown-signup button {
+  min-height: 44px;
+  border-radius: var(--radius);
+}
+.buttondown-signup input[type="email"] {
+  flex: 1;
+  min-width: 0;
+  padding: 0 13px;
+  border: 1px solid var(--tertiary);
+  background: var(--theme);
+  color: var(--primary);
+  font-size: 16px;
+}
+.buttondown-signup input::placeholder { color: var(--secondary); }
+.buttondown-signup button {
+  background: var(--primary);
+  color: var(--theme);
+  padding: 0 18px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.buttondown-signup button:hover {
+  background: var(--writing-accent);
+}
+.buttondown-signup :focus-visible {
+  outline: 3px solid var(--writing-accent);
+  outline-offset: 2px;
+}
+.footer-signup {
+  width: min(380px, 100% - 2 * var(--gap));
+  margin: 32px auto 16px;
+}
+
+/* Keep the profile and signup together on tall and short screens. */
+body:has(.main > .profile) {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+.main:has(> .profile) {
+  width: 100%;
+  margin: auto auto 0;
+}
+.main:has(> .profile), .main .profile { min-height: 0; }
+.home-signup {
+  width: min(426px, 100% - 2 * var(--gap));
+  background: var(--entry);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin: 0 auto auto;
+  padding: 22px 24px 24px;
+}
+.home-signup h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+.home-signup svg { color: var(--writing-accent); }
+.home-signup button { background: var(--writing-accent); }
+.home-signup button:hover { background: var(--primary); }
+.home-signup + .footer { margin-block: 16px 0; }
+@media (max-width: 600px), (max-height: 760px) {
+  .profile img { width: 124px; height: 124px; transform: none; }
+  .profile .profile_inner h1 { font-size: 30px; padding-block: 8px; }
+  .home-signup { padding: 16px; }
+  .home-signup h2 { font-size: 18px; margin-bottom: 12px; }
+}
+@media (max-width: 400px) {
+  .profile .button { margin: 5px; font-size: 16px; }
+  .buttondown-signup button { padding-inline: 12px; font-size: 14px; }
+  .buttondown-signup input[type="email"] { padding-inline: 9px; }
+}
+@media (max-width: 355px) {
+  .profile .button-inner { padding-inline: 4px; }
+  .home-signup { padding: 12px; }
+}

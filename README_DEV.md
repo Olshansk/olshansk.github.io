@@ -104,7 +104,8 @@ These checks also run as part of `make test` and CI.
   More tags lists the remaining published actions.
 - **Three stored tags** identify each entry, e.g. `["TIX", "TIT", "TodayIThought"]`.
   The two action badges filter the archive. Keep subjects in `topics`.
-- **One signup** appears at the bottom of each HTML page.
+- **Buttondown signup** appears above the footer on every page, directly below the profile buttons on the homepage.
+  TIX and its filtered archives also offer signup above the filters.
   Buttondown forms stay out of Markdown exports and feeds.
 
 [The action registry](data/tix.json) supplies codes, full names and pinned order to both Hugo and the capture tools.

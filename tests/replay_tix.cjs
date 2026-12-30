@@ -22,7 +22,7 @@ async function check(page) {
   const email = page.getByLabel("Email address");
   const actions = {
     home: () => page.goto("/"),
-    "profile-tix": () => page.locator('.buttons [title="TIX"]').click(),
+    "profile-tix": () => page.locator('.buttons [title="TIX (Blog)"]').click(),
     "filter-blogs": () => page.locator('.tix-pins [href="/tags/tib/"]').press("Enter"),
     "open-article": () => page.locator(`[aria-label="Read ${truth.title}"]`).click(),
     "scroll-end": async () => {
@@ -40,13 +40,21 @@ async function check(page) {
     await actions[action]();
   }
 
-  const scenes = {TIX: "/tix/", TIB: "/tags/tib/", footer: expected.path};
+  const scenes = {home: "/", TIX: "/tix/", TIB: "/tags/tib/", footer: expected.path};
   for (const { scene, width, height } of replay("screen", "browser-snapshot")) {
     assert.ok(Object.hasOwn(scenes, scene) && Number.isInteger(width) && Number.isInteger(height));
     await page.setViewportSize({ width, height });
     await page.goto(scenes[scene]);
-    if (scene === "footer") await email.scrollIntoViewIfNeeded();
-    else assert.equal(await active.locator("b").innerText(), scene);
+    if (scene === "footer") {
+      await email.scrollIntoViewIfNeeded();
+      const article = await page.locator(".writing-page").boundingBox();
+      const nav = await page.locator(".writing-nav").boundingBox();
+      assert.ok(nav.y > article.y + article.height);
+    } else {
+      if (scene !== "home") assert.equal(await active.locator("b").innerText(), scene);
+      const form = await page.locator(".buttondown-signup").first().boundingBox();
+      assert.ok(form.y >= 0 && form.y + form.height <= height, scene);
+    }
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     if (process.env.TIX_SCREENSHOTS) {
       await page.screenshot({ animations: "disabled", path: `${process.env.TIX_SCREENSHOTS}/${scene}-${width}.png` });

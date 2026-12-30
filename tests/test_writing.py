@@ -73,6 +73,8 @@ def test_only_current_writing_routes(site):
     assert not (site / "tags/blog").exists()
     home = (site / "index.html").read_text()
     assert home.count('class="button" href="/tix/"') == 1
+    assert home.count('title="TIX (Blog)"') == 2
+    assert "Get new posts by email" in home
     assert 'title="Writing"' not in home
     assert 'title="Blog"' not in home
     assert 'href="/tix/"' in (site / "404.html").read_text()
@@ -124,6 +126,7 @@ def test_actions_match_the_published_articles_in_both_tag_spellings(site):
 
 def test_archive_controls_and_metadata(site):
     listing = (site / "tix/index.html").read_text()
+    assert "<h1>TIX (Blog)</h1>" in listing
     pins = re.search(r'<div class="tix-pins">(.*?)</div>', listing, re.S)[1]
     assert re.findall(r"<b>(.*?)</b>", pins) == ["TIX", "TIQ", "TIB", "TIT"]
     assert '<details class="tix-more">' in listing
@@ -144,12 +147,25 @@ def test_archive_controls_and_metadata(site):
                 assert 'class="meta-started"' in view
 
 
-def test_once_per_html_page_and_never_in_exports(site):
+def test_adjacent_posts_follow_the_article(site):
+    page = (site / "tix/2026-12-26-working-with-enterprises/index.html").read_text()
+    nav = page.split('<nav class="writing-nav"', 1)[1].split("</nav>", 1)[0]
+    assert page.index("</article>") < page.index(nav) < page.index("</main>")
+    links = re.findall(r'<a href="(/tix/[^"]+)" rel="(prev|next)">', nav)
+    assert [rel for _, rel in links] == ["prev", "next"]
+    assert links[0][0] != links[1][0]
+
+
+def test_signup_above_footer_and_archive_filters_only(site):
     for path in site.rglob("*.html"):
         page = path.read_text()
         if '<body' in page and '<main class="main">' in page:
-            assert page.count(SIGNUP) == 1, path
-            assert page.index("</main>") < page.index(SIGNUP) < page.index('<footer class="footer">')
+            footer = page[page.index("</main>"):page.index('<footer class="footer">')]
+            assert footer.count(SIGNUP) == 1, path
+            filters = page.find('class="tix-filters"')
+            if filters != -1:
+                assert page[:filters].count(SIGNUP) == 1, path
+            assert page.count(SIGNUP) == (2 if filters != -1 else 1), path
             assert "mailerlite" not in page.lower()
     for suffix in ("xml", "md", "txt", "json"):
         for path in site.rglob(f"*.{suffix}"):

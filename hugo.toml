@@ -79,7 +79,7 @@ unsafe = true
       name = "Resume"
       url = "/pdfs/DanielOlshanskyResume.pdf"
     [[params.profileMode.buttons]]
-      name = "TIX"
+      name = "TIX (Blog)"
       url = "/tix/"
     [[params.profileMode.buttons]]
       name = "Books"
@@ -161,7 +161,7 @@ unsafe = true
   url = "/about/"
 
 [[menu.main]]
-  name = "TIX"
+  name = "TIX (Blog)"
   weight = 2
   url = "/tix/"
 

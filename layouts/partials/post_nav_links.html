@@ -1,0 +1,17 @@
+{{- $pages := where site.RegularPages "Type" "in" site.Params.mainSections -}}
+{{- if and (gt (len $pages) 1) (in $pages .) }}
+<nav class="writing-nav" id="adjacent-posts" aria-label="Adjacent posts">
+  {{- with $pages.Next . }}
+  <a href="{{ .RelPermalink }}" rel="prev">
+    <span><span aria-hidden="true">←</span> Previous</span>
+    {{ .Title }}
+  </a>
+  {{- end }}
+  {{- with $pages.Prev . }}
+  <a href="{{ .RelPermalink }}" rel="next">
+    <span>Next <span aria-hidden="true">→</span></span>
+    {{ .Title }}
+  </a>
+  {{- end }}
+</nav>
+{{- end }}

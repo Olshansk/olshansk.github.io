@@ -5,6 +5,8 @@
   "adapter": "browser-snapshot",
   "source": "synthetic",
   "inputs": [
+    {"ms": 0, "scene": "home", "width": 375, "height": 667},
+    {"ms": 0, "scene": "home", "width": 1280, "height": 800},
     {"ms": 0, "scene": "TIX", "width": 390, "height": 844},
     {"ms": 0, "scene": "TIX", "width": 1280, "height": 900},
     {"ms": 400, "scene": "TIB", "width": 390, "height": 844},

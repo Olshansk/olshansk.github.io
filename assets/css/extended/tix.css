@@ -2,8 +2,14 @@
 .writing-section-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px 18px;
   margin-bottom: 21px;
+}
+.writing-section-header .buttondown-signup {
+  flex: 1 0 300px;
+  max-width: 360px;
+  margin-inline-start: auto;
 }
 .writing-section-header .section-rss {
   color: var(--secondary);
@@ -96,6 +102,8 @@
 @media (max-width: 600px) {
   .writing-section-header { margin-bottom: 14px; }
   .writing-section-header h1 { font-size: 33px; }
+  .writing-section-header .section-rss { margin-inline-start: auto; }
+  .writing-section-header .buttondown-signup { flex-basis: 100%; max-width: none; }
   .tix-pins { gap: 6px; }
   .tix-pins a { padding: 11px 0; gap: 1px; }
   .tix-pins b { font-size: 17px; }
