@@ -32,18 +32,18 @@ How does that compare with the headcounts of other companies when they hit $1T?
 
 Here’s what I had Codex put together.
 
-<a href="/images/tix/2026-12-23-software-singularity-chart/"><img loading="lazy" src="/images/tix/2026-12-23-software-singularity-chart/first-trillion.png" alt="Employees and annual revenue at $1T. Apple had 123,000 employees, Meta had 58,600 and Anthropic had about 5,300. OpenAI is shown at its private valuation." width="2760" height="1880" style="width: 100%; max-width: 100%; height: auto; margin-inline: auto; transform: none;" /></a>
+<details style="background: var(--code-bg); border-radius: 6px; padding: 0 14px; font-size: 0.9em; line-height: 1.55; margin-bottom: 8px;">
+<summary style="cursor: pointer; padding: 10px 0; font-weight: 600; color: var(--writing-accent);">About the chart and data</summary>
 
-<details>
-<summary>About the chart and the data</summary>
+**What I compared.** I wanted a rough sense of how big these companies were, in revenue and headcount, when they crossed the Titan threshold.
 
-Codex generated this chart, and I didn’t verify the data by hand.
-It doesn’t distinguish contractors from full-time employees or engineers from everyone else.
-I wanted a rough sense of how big these companies were, in revenue and headcount, when they crossed the Titan threshold.
+**Limitations.** Codex generated this chart, and I didn’t verify the data by hand. It doesn’t distinguish contractors from full-time employees or engineers from everyone else.
 
 [Explore the chart and sources](/images/tix/2026-12-23-software-singularity-chart/) · [Download the data](/images/tix/2026-12-23-software-singularity-chart/first-trillion.csv)
 
 </details>
+
+<a href="/images/tix/2026-12-23-software-singularity-chart/"><img loading="lazy" src="/images/tix/2026-12-23-software-singularity-chart/first-trillion.png" alt="Employees and annual revenue at $1T. Apple had 123,000 employees, Meta had 58,600 and Anthropic had about 5,300. OpenAI is shown at its private valuation." width="2760" height="1880" style="width: 100%; max-width: 100%; height: auto; margin-inline: auto; transform: none;" /></a>
 
 On paper, that puts Anthropic in the same ballpark as Meta and Tesla.
 But Boris is talking about what one product engineer can get done, and I’m counting everyone on payroll.
