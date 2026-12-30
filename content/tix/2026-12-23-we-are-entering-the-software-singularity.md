@@ -1,6 +1,7 @@
 ---
 title: 'The Faster I can Build, the Slower I need to Write'
-date: 2026-12-23
+date: 2026-12-30T11:28:53-08:00
+started: "2026-12-23"
 draft: false
 author: ["Boris Cherny"]
 tags: ["TIX", "TIR", "TodayIRead"]
