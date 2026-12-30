@@ -34,9 +34,9 @@ a{color:#006b66}
 <article></article>
 <dialog id="settings"><header><h2>About this chart</h2><button id="close">Close</button></header>
 <nav><label>Highlight <select id="choose"><option value="">All companies</option></select></label><label><input type="checkbox" id="split"> Separate charts</label></nav>
-<p>Select any company for the figures and sources. The chart covers 20 public companies and one private funding round as of December 30, 2026.</p>
-<div class="note"><p><b>Reading the charts.</b> Both vertical axes use logarithmic scales. <span id="how"></span> Dates include intraday crossings and IPOs. The purple label marks a private valuation. OpenAI’s $1.25T private valuation was reported on November 6, 2026.</p>
-<p><b>Reporting periods.</b> Revenue is for the last fiscal year ending before the milestone. Headcounts use the same year-end except for SK hynix, SpaceX and OpenAI (March 2026) and Anthropic (September 2026). An asterisk and ~ mark approximate figures for Anthropic and OpenAI. The reporting periods differ from the milestone dates. SpaceX reported more than 22,000 employees.</p>
+<p>Select any company for the figures and sources. The chart covers 20 public companies as of December 30, 2026.</p>
+<div class="note"><p><b>Reading the charts.</b> Both vertical axes use logarithmic scales. <span id="how"></span> Dates include intraday crossings and IPOs.</p>
+<p><b>Reporting periods.</b> Revenue is for the last fiscal year ending before the milestone. Headcounts use the same year-end except for SK hynix and SpaceX (March 2026) and Anthropic (September 2026). An asterisk and ~ mark approximate figures for Anthropic. The reporting periods differ from the milestone dates. SpaceX reported more than 22,000 employees.</p>
 <p><b>Market data.</b> PetroChina uses its Shanghai debut price, TSMC its U.S. depositary receipts and Samsung Electronics its common shares. Staff definitions vary by company.</p></div>
 <footer><a download href="/images/tix/2026-12-23-software-singularity-chart/first-trillion.csv">Download data and sources ↓</a></footer></dialog>
 <script>
@@ -246,27 +246,16 @@ const rows=[
     "Public debut. About 5,300 staff in September 2026. The prior fiscal year understates sales at IPO. Revenue was already $33.24B in the first nine months of 2026.",
     "https://www.investing.com/news/stock-market-news/anthropic-set-to-soar-in-debut-will-ai-peers-follow-5039533",
     "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
-  ],
-  [
-    "OpenAI",
-    "2026-11-06",
-    4500,
-    13,
-    "2025-12",
-    "Reuters reported a private round valuing OpenAI at $1.25T. The date is the report date. Staff is a March 2026 estimate, not a November count. The $13B annual revenue figure is also reported, not a run rate.",
-    "https://ca.marketscreener.com/news/openai-secures-11-billion-funding-at-1-25-trillion-valuation-bloomberg-news-reports-ce785fd2dc8bf622",
-    "https://www.investing.com/news/stock-market-news/openai-sees-compute-spend-of-around-600-billion-by-2030-cnbc-reports-4517341",
-    "https://finance.yahoo.com/sectors/technology/articles/openai-nearly-double-workforce-8-120814494.html"
   ]
 ]
 ;
-const approx=name=>['Anthropic','OpenAI'].includes(name)?'~':'';
+const approx=name=>name==='Anthropic'?'~':'';
 const marked=name=>name+(approx(name)?'*':'');
-const chartNote='* Approximate figures for Anthropic and OpenAI. OpenAI’s valuation was private.';
-const names=['PetroChina','Apple','Amazon','Microsoft','Saudi Aramco','Google','Meta','Tesla','Nvidia','TSMC','Berkshire','Broadcom','Eli Lilly','Walmart','Samsung','Micron','SK hynix','SpaceX','AMD','Anthropic','OpenAI'];
+const chartNote='* Approximate figures for Anthropic.';
+const names=['PetroChina','Apple','Amazon','Microsoft','Saudi Aramco','Google','Meta','Tesla','Nvidia','TSMC','Berkshire','Broadcom','Eli Lilly','Walmart','Samsung','Micron','SK hynix','SpaceX','AMD','Anthropic'];
 const pos=[
-[[120,113],[269,208],[303,99],[336,168],[408,246],[428,187],[537,269],[585,216],[705,298],[804,215],[841,112],[844,268],[927,243],[970,19],[996,145],[1060,198],[1060,230],[970,314],[1060,268],[1005,365],[1060,402]],
-[[120,218],[269,116],[277,159],[335,192],[418,96],[428,146],[556,192],[585,261],[705,293],[803,198],[841,89],[839,252],[923,225],[971,48],[997,125],[1060,238],[1060,199],[973,304],[1060,271],[1009,391],[1060,330]]];
+[[120,113],[269,208],[303,99],[336,168],[408,246],[428,187],[537,269],[585,216],[705,298],[804,215],[841,112],[844,268],[927,243],[970,19],[996,145],[1060,198],[1060,230],[970,314],[1060,268],[1005,365]],
+[[120,218],[269,116],[277,159],[335,192],[418,96],[428,146],[556,192],[585,261],[705,293],[803,198],[841,89],[839,252],[923,225],[971,48],[997,125],[1060,238],[1060,199],[973,304],[1060,271],[1009,391]]];
 const $=s=>document.querySelector(s),Y=v=>v*1.16+58;
 const txt=(x,y,t,size=14,anchor='start',attr='')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" dominant-baseline="central" font-size="'+size+'" '+attr+'>'+t+'</text>';
 const line=(x,y,a,b,c='#d7ded9',extra='')=>'<path d="M'+x+' '+y+' L'+a+' '+b+'" stroke="'+c+'" '+extra+'/>';
@@ -280,22 +269,23 @@ let a=y(value);s+=line(79,a,1230,a)+txt(65,a,j?'$'+value.toLocaleString('en-US')
 for(let k=-1;k<=9;k++){let x=k<0?108:230+90*k;s+=line(x,60,x,545,'#d3dad6','stroke-dasharray="3 6"')+txt(x,561,k<0?2007:2018+k,14,'middle')}
 s+=txt(169,561,'//',16,'middle')+line(79,541,159,541,'#93aaa6')+line(179,541,1040,541,'#93aaa6');
 rows.forEach(([name,d,e,r],i)=>{
-let x=i?230+90*(Date.parse(d)-Date.parse('2018-01-01'))/31557600000:108,a=y(j?r:e),[b,t]=pos[j][i],v=Y(t),right=b>x,col=i===20?'#903883':c;
+let x=i?230+90*(Date.parse(d)-Date.parse('2018-01-01'))/31557600000:108,a=y(j?r:e),[b,t]=pos[j][i],v=Y(t),right=b>x;
 let num=approx(name)+(j?'$'+r.toFixed(1)+'B':(i===17?'&gt;':'')+short(e));
-s+='<g tabindex="0" role="button" aria-label="'+marked(name)+' '+d+' '+num+'" data-id="'+i+'">'+line(x,a,b+(right?-5:5),v,col,'stroke-width="1.15"')+'<circle cx="'+x+'" cy="'+a+'" r="9" fill="transparent"/>'+(i===20?'<path d="M'+x+' '+(a-8)+'l8 8 -8 8 -8 -8z" fill="'+col+'" stroke="white"/>':'<circle cx="'+x+'" cy="'+a+'" r="5.6" fill="'+col+'" stroke="#faf9f4" stroke-width="1.4"/>')+txt(b,v,marked(names[i])+' <tspan fill="'+col+'" font-weight="600">'+num+'</tspan>',15,right?'start':'end','style="paint-order:stroke;stroke:white;stroke-width:4px;stroke-linejoin:round"')+'</g>'});
+s+='<g tabindex="0" role="button" aria-label="'+marked(name)+' '+d+' '+num+'" data-id="'+i+'">'+line(x,a,b+(right?-5:5),v,c,'stroke-width="1.15"')+'<circle cx="'+x+'" cy="'+a+'" r="9" fill="transparent"/>'+'<circle cx="'+x+'" cy="'+a+'" r="5.6" fill="'+c+'" stroke="#faf9f4" stroke-width="1.4"/>'+txt(b,v,marked(names[i])+' <tspan fill="'+c+'" font-weight="600">'+num+'</tspan>',15,right?'start':'end','style="paint-order:stroke;stroke:white;stroke-width:4px;stroke-linejoin:round"')+'</g>'});
 return s+(j?txt(1230,599,chartNote,14,'end'):'')+'</svg>'}
 function paired(){
  const green='#006e65',orange='#b04114',ink='#132e36',purple='#833676';
- const label=(x,y,t,size,col,weight=600,anchor='middle',extra='')=>txt(x,y,t,size,anchor,'style="fill:'+col+';font-weight:'+weight+'" '+extra);
+ const label=(x,y,t,size,c,weight=600,anchor='middle',extra='')=>txt(x,y,t,size,anchor,'style="fill:'+c+';font-weight:'+weight+'" '+extra);
  const order=rows.map((r,i)=>i).sort((a,b)=>rows[a][1].localeCompare(rows[b][1]));
+ const step=(1391-89)/order.length;
  const height=v=>605-182*Math.log10(v/4);
  let s='<svg class="plot" role="group" aria-label="Employees and annual revenue by date of first trillion" viewBox="0 0 1480 858">';
  s+=label(10,34,'●  Employees',23,green,700,'start')+label(1470,34,'Annual revenue (USD)  ■',23,orange,700,'end');
  for(let k=1;k<order.length;k+=2){
-   s+='<rect x="'+(89+62*k)+'" y="61" width="62" height="721" fill="#eaf2f0"/>';
+   s+='<rect x="'+(89+step*k)+'" y="61" width="'+step+'" height="721" fill="#eaf2f0"/>';
  }
  for(const year of new Set(order.map(i=>rows[i][1].slice(0,4)))){
-   const group=order.filter(i=>rows[i][1].startsWith(year)),left=89+62*order.indexOf(group[0]),w=62*group.length;
+   const group=order.filter(i=>rows[i][1].startsWith(year)),left=89+step*order.indexOf(group[0]),w=step*group.length;
    s+=label(left+w/2,807,year,17,ink,700)+line(left+4,784,left+w-4,784,'#829893');
  }
  for(let v of [5,10,20,50,100,200,500,1000,2000]){
@@ -303,16 +293,16 @@ function paired(){
    s+=line(89,y,1391,y,'#cbd6d1')+label(76,y,short(v*1000),15,green,600,'end')+label(1403,y,v>=1000?'$'+v/1000+'T':'$'+v+'B',15,orange,600,'start');
  }
  order.forEach((i,k)=>{
-   const [name,d,e,r]=rows[i],x=120+62*k,a=height(e/1000),b=height(r),priv=i===20;
+   const [name,d,e,r]=rows[i],x=89+step*(k+0.5),a=height(e/1000),b=height(r);
    const date=new Date(d+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'}).replace('Sept','Sep');
    s+='<g class="pair" tabindex="0" role="button" aria-label="'+marked(name)+', '+d+', '+approx(name)+e+' employees, '+approx(name)+'$'+r+' billion revenue" data-id="'+i+'">';
-   s+='<rect class="lane" x="'+(x-30)+'" y="61" width="60" height="721" fill="transparent"/>';
+   s+='<rect class="lane" x="'+(x-step/2)+'" y="61" width="'+step+'" height="721" fill="transparent"/>';
    s+=line(x,76,x,630,'#c5cfca','stroke-dasharray="2 5"');
    const offset=Math.abs(a-b)<20?9:0;
    s+='<circle cx="'+(x-offset)+'" cy="'+a+'" r="7.5" fill="'+green+'" stroke="#fff" stroke-width="1.6"/><rect x="'+(x+offset-7)+'" y="'+(b-7)+'" width="14" height="14" rx="1" fill="'+orange+'" stroke="#fff" stroke-width="1.6"/>';
    s+=label(x,a+(a<=b?-21:21),(i===17?'&gt;':approx(name))+short(e),14,green,700)+label(x,b+(b<a?-21:21),approx(name)+'$'+r.toFixed(1)+'B',14,orange,700);
-   s+=label(x+6,642,i===4?'Aramco':marked(names[i]),21,priv?purple:ink,750,'end','transform="rotate(-54 '+(x+6)+' 642)"');
-   s+=label(x,765,date,14,priv?purple:ink,500)+'</g>';
+   s+=label(x+6,642,i===4?'Aramco':marked(names[i]),21,ink,750,'end','transform="rotate(-54 '+(x+6)+' 642)"');
+   s+=label(x,765,date,14,ink,500)+'</g>';
  });
  return s+label(1385,842,chartNote,15,purple,600,'end')+'</svg>'
 }
