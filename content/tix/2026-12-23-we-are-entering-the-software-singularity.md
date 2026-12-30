@@ -110,7 +110,7 @@ You still proceed with caution and make calculated moves.
 
 ## Clarity of thought & sight
 
-The faster I can build something, the more I feel the need to write.
+The faster I can build, the more I feel the need to slowly write.
 
 I’ve started using my [reMarkable](https://remarkable.com) tablet to read and annotate blog posts by hand.
 I need to get away from screens, write by hand, and occasionally write a reflection like this one.
@@ -118,7 +118,7 @@ I need to get away from screens, write by hand, and occasionally write a reflect
 Sometimes I vibe an infographic like the one above.
 Other times I need to draw it out on a whiteboard or in [Excalidraw](https://excalidraw.com).
 
-**I remember what I produce, not what I consume.**
+**I remember what I produce, not what I consume.** We need to maintain the muscle of Recall over precision.
 
 I’m writing this to force myself to slow down, reflect on what I’ve read, and clarify my thinking.
 In a world where everything can be done quickly, there’s value in slowing down.
