@@ -1,0 +1,15 @@
+{
+  "pinned": ["TIX", "TIQ", "TIB", "TIT"],
+  "actions": {
+    "TIB": "TodayIBlogged",
+    "TIF": "TodayIFramed",
+    "TII": "TodayIIdeated",
+    "TIJ": "TodayIJoke",
+    "TIO": "TodayIObserved",
+    "TIQ": "TodayIQuoted",
+    "TIR": "TodayIRead",
+    "TIRf": "TodayIReflected",
+    "TIT": "TodayIThought",
+    "TITw": "TodayITweeted"
+  }
+}

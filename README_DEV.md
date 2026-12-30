@@ -99,31 +99,31 @@ These checks also run as part of `make test` and CI.
 
 ## Today I X
 
-The blog lives at `/posts/`; Today I X lives at `/tix/`. X is a placeholder for
-anything worth capturing: something read, quoted, found, or thought about.
-Each section shows one RSS link. Entries display a type badge above the title
-and separate, smaller monospace date, reading time, and word-count metadata.
+- **One archive** at `/tix/` includes blogs, thoughts, quotes and every other individual entry.
+- **Four pinned filters** show all entries (TIX), quotes (TIQ), blogs (TIB) and thoughts (TIT).
+  More tags lists the remaining published actions.
+- **Three stored tags** identify each entry, e.g. `["TIX", "TIT", "TodayIThought"]`.
+  The two action badges filter the archive. Keep subjects in `topics`.
+- **One signup** appears at the bottom of each HTML page.
+  Buttondown forms stay out of Markdown exports and feeds.
 
-Every TIX entry uses exactly two tags: `TIX`, then one CamelCase `TodayI…`
-action. Store the values without `#`; listing badges and article tag links render
-it (e.g. `#TIX #TodayIRead` or `#TIX #TodayIIdeated`). Use `TodayIQuoted` for
-quotes and `TodayIFound` for discoveries. Tags are the classification source;
-do not add duplicate `TIR`, `Today I Read`, `quote`, or `excerpt` tags, or
-`capture_kind`/`entry_type` fields. Blog tags are unchanged.
+[The action registry](data/tix.json) supplies codes, full names and pinned order to both Hugo and the capture tools.
+Add a unique code and full name there before introducing a new action.
+Never reassign an existing code. For example, Tweeted uses TITw because Thought uses TIT.
 
-This replaces the former `/reading/` section and URLs. The older quote and
-ideas logs remain at `/quotes/` and `/ideas/`, using the same classification
-contract. Only the TIX section owns `/tix/`.
+| Contents | RSS |
+|---|---|
+| Everything published, including reviews and running logs | `/index.xml` |
+| Individual writing entries | `/tix/index.xml` |
+| Blogs | `/tags/todayiblogged/index.xml` |
+| Thoughts | `/tags/todayithought/index.xml` |
+| Quotes | `/tags/todayiquoted/index.xml` |
+| Reading notes and excerpts | `/tags/todayiread/index.xml` |
 
-| Content | RSS | Tags |
-|---|---|---|
-| Everything published | `/index.xml` | All tags |
-| Blog | `/posts/index.xml` | `blog` |
-| Today I X entries | `/tix/index.xml` | `TIX`, plus the action |
-| All TIX content, including legacy logs | `/tags/tix/index.xml` | `TIX` |
-| Quotes, including the legacy log | `/tags/todayiquoted/index.xml` | `TIX`, `TodayIQuoted` |
-| Reading notes and excerpts | `/tags/todayiread/index.xml` | `TIX`, `TodayIRead` |
-| Ideas, including the legacy log | `/tags/todayiideated/index.xml` | `TIX`, `TodayIIdeated` |
+Retire the old writing routes and feeds without redirects.
+Keep the standalone quotes and ideas logs separate.
+When migrating, check that the full archive and each filtered feed contain exactly the expected published entries, with original prose, dates, sources and assets intact.
+One dated source yields one article. Drafts stay out of production.
 
 Each new capture target creates its own branch from `origin/main`, commits only its entry, runs capture tests and a production Hugo build, and opens a custom draft PR.
 Requires authenticated `gh`, Git push access, Hugo, and uv.
