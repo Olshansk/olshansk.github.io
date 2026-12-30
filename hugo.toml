@@ -76,23 +76,23 @@ unsafe = true
     imageTitle = "Daniel Olshansky"
 
     [[params.profileMode.buttons]]
-      name = "Resume"
-      url = "/pdfs/DanielOlshanskyResume.pdf"
-    [[params.profileMode.buttons]]
       name = "TIX (Blog)"
       url = "/tix/"
     [[params.profileMode.buttons]]
-      name = "Books"
-      url = "book"
-    [[params.profileMode.buttons]]
       name = "Movies"
       url = "movie"
+    [[params.profileMode.buttons]]
+      name = "Books"
+      url = "book"
     [[params.profileMode.buttons]]
       name = "Shows"
       url = "tv"
     [[params.profileMode.buttons]]
       name = "Podcasts"
       url = "https://olshansky.notion.site/768504560fd54cdaa7e24b6c3f31a21e"
+    [[params.profileMode.buttons]]
+      name = "Resume"
+      url = "/pdfs/DanielOlshanskyResume.pdf"
 
   # Social Icons
   [[params.socialIcons]]
