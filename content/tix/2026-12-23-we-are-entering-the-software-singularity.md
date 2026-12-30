@@ -3,7 +3,7 @@ title: 'How big were they at $1T?'
 date: 2026-12-23
 draft: false
 author: ["Boris Cherny"]
-tags: ["TIX", "TodayIRead"]
+tags: ["TIX", "TIR", "TodayIRead"]
 ShowToc: false
 ---
 
