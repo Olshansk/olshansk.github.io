@@ -12,7 +12,7 @@ Hey, I’m Daniel, and I usually go by Olshansky 👋
 
 📄 **[Resume / CV](/pdfs/DanielOlshanskyResume.pdf)** — the one-pager if you’re in a hurry.
 
-I have a couple of hidden pages with [quotes](/quotes/) & [side project ideas](/tix/), if you’re curious.
+I also keep [quotes](/quotes/) & [side project ideas](/ideas/), if you’re curious.
 
 ## My Mission
 
@@ -125,7 +125,7 @@ Want more of: improv 🎭, comedy clubs 🎤, new physical skills 🤹, podcasti
 ### Writing
 
 - [Substack](https://olshansky.substack.com) — Newsletter and long-form
-- [Substack Notes](https://olshansky.substack.com/notes) — Reshares and shorts
+- [Substack Notes](https://substack.com/@olshansky/notes) — Reshares and shorts
 - [Medium](https://olshansky.medium.com) — Technical articles
 
 ### Social
@@ -147,6 +147,4 @@ Always down to meet in person — coffee, dinner, or a hike.
 
 ## Subscribe
 
-[Subscribe on Substack](https://olshansky.substack.com), follow [the RSS feed](https://olshansky.info/index.xml), or join the email list for special updates:
-
-{{< mailerlite >}}
+[Subscribe on Substack](https://olshansky.substack.com) or follow [the RSS feed](https://olshansky.info/index.xml).

@@ -1,60 +1,7 @@
 {{- if not (.Param "hideFooter") }}
 
-{{- if .IsHome }}
 {{- with site.Params.buttondownUsername }}
 {{- partial "buttondown-signup.html" . }}
-{{- else }}
-<div
-  style="
-    margin: 40px auto 20px auto;
-    max-width: 400px;
-    text-align: center;
-    padding: 0 20px;
-  "
->
-  <!-- Simple newsletter form -->
-  <form
-    action="https://assets.mailerlite.com/jsonp/1808558/forms/166107803928233822/subscribe"
-    method="post"
-    target="_blank"
-    style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;"
-  >
-    <input
-      type="email"
-      name="fields[email]"
-      placeholder="Your email address"
-      required
-      style="
-        flex: 1;
-        min-width: 200px;
-        padding: 10px;
-        border: 1px solid var(--border);
-        border-radius: 4px;
-        background: var(--theme);
-        color: var(--primary);
-        font-size: 14px;
-      "
-    />
-    <input type="hidden" name="ml-submit" value="1" />
-    <input type="hidden" name="anticsrf" value="true" />
-    <button
-      type="submit"
-      style="
-        padding: 10px 20px;
-        border: 1px solid var(--border);
-        border-radius: 4px;
-        background: var(--primary);
-        color: var(--theme);
-        font-weight: 600;
-        font-size: 14px;
-        cursor: pointer;
-      "
-    >
-      Subscribe
-    </button>
-  </form>
-</div>
-{{- end }}
 {{- end }}
 
 <footer class="footer">
