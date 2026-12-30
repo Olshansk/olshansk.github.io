@@ -39,7 +39,7 @@ Also, I see the irony in annotating the original PDF by hand but having this inf
 
 </details>
 
-<a href="/images/tix/2026-12-23-software-singularity-chart/"><img loading="lazy" src="/images/tix/2026-12-23-software-singularity-chart/first-trillion.png" alt="Employees and annual revenue at $1T. Apple had 123,000 employees, Meta had 58,600 and Anthropic had about 5,300. OpenAI is shown at its private valuation." width="2760" height="1880" style="width: 100%; max-width: 100%; height: auto; margin-inline: auto; transform: none;" /></a>
+<a href="/images/tix/2026-12-23-software-singularity-chart/"><img loading="lazy" src="/images/tix/2026-12-23-software-singularity-chart/first-trillion.png" alt="Employees and annual revenue at $1T. Apple had 123,000 employees, Meta had 58,600 and Anthropic had about 5,300." width="2760" height="1880" style="width: 100%; max-width: 100%; height: auto; margin-inline: auto; transform: none;" /></a>
 
 Both Meta (58,600 employees) and Tesla (70,800) fall within my hypothetical range of 50,000 to 100,000.
 
