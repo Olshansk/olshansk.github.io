@@ -36,7 +36,7 @@ a{color:#006b66}
 <nav><label>Highlight <select id="choose"><option value="">All companies</option></select></label><label><input type="checkbox" id="split"> Separate charts</label></nav>
 <p>Select any company for the figures and sources. The chart covers 20 public companies and one private funding round as of December 30, 2026.</p>
 <div class="note"><p><b>Reading the charts.</b> Both vertical axes use logarithmic scales. <span id="how"></span> Dates include intraday crossings and IPOs. The purple label marks a private valuation. OpenAI’s $1.25T private valuation was reported on November 6, 2026.</p>
-<p><b>Reporting periods.</b> Revenue is for the last fiscal year ending before the milestone. Headcounts use the same year-end except for SK hynix, SpaceX and OpenAI (March 2026) and Anthropic (September 2026). OpenAI figures are estimates. SpaceX reported more than 22,000 employees.</p>
+<p><b>Reporting periods.</b> Revenue is for the last fiscal year ending before the milestone. Headcounts use the same year-end except for SK hynix, SpaceX and OpenAI (March 2026) and Anthropic (September 2026). An asterisk and ~ mark approximate figures for Anthropic and OpenAI. The reporting periods differ from the milestone dates. SpaceX reported more than 22,000 employees.</p>
 <p><b>Market data.</b> PetroChina uses its Shanghai debut price, TSMC its U.S. depositary receipts and Samsung Electronics its common shares. Staff definitions vary by company.</p></div>
 <footer><a download href="/images/tix/2026-12-23-software-singularity-chart/first-trillion.csv">Download data and sources ↓</a></footer></dialog>
 <script>
@@ -260,6 +260,9 @@ const rows=[
   ]
 ]
 ;
+const approx=name=>['Anthropic','OpenAI'].includes(name)?'~':'';
+const marked=name=>name+(approx(name)?'*':'');
+const chartNote='* Approximate figures for Anthropic and OpenAI. OpenAI’s valuation was private.';
 const names=['PetroChina','Apple','Amazon','Microsoft','Saudi Aramco','Google','Meta','Tesla','Nvidia','TSMC','Berkshire','Broadcom','Eli Lilly','Walmart','Samsung','Micron','SK hynix','SpaceX','AMD','Anthropic','OpenAI'];
 const pos=[
 [[120,113],[269,208],[303,99],[336,168],[408,246],[428,187],[537,269],[585,216],[705,298],[804,215],[841,112],[844,268],[927,243],[970,19],[996,145],[1060,198],[1060,230],[970,314],[1060,268],[1005,365],[1060,402]],
@@ -270,7 +273,7 @@ const line=(x,y,a,b,c='#d7ded9',extra='')=>'<path d="M'+x+' '+y+' L'+a+' '+b+'" 
 const short=n=>n>=1000000?(n/1e6).toFixed(1)+'M':+(n/1000).toFixed(1)+'k';
 function plot(j){
 let c=j?'#c55223':'#00796f',y=v=>Y(400-(j?155:140)*Math.log10(v/(j?4:4000)));
-let s='<svg class="plot" role="group" aria-label="'+(j?'Annual revenue':'Workforce')+' by crossing date" viewBox="0 0 1250 580">';
+let s='<svg class="plot" role="group" aria-label="'+(j?'Annual revenue':'Workforce')+' by crossing date" viewBox="0 0 1250 '+(j?620:580)+'" >';
 s+=txt(0,25,j?'02   Annual revenue (USD)':'01   Employees',23,'start','font-weight="600" style="fill:'+c+'"')+txt(1230,25,'LOG SCALE',11,'end','letter-spacing="2"');
 for(let value of j?[5,10,20,50,100,200,500,1000]:[5000,10000,20000,50000,100000,200000,500000,1000000,2000000]){
 let a=y(value);s+=line(79,a,1230,a)+txt(65,a,j?'$'+value.toLocaleString('en-US')+'B':short(value),13,'end')}
@@ -278,9 +281,9 @@ for(let k=-1;k<=9;k++){let x=k<0?108:230+90*k;s+=line(x,60,x,545,'#d3dad6','stro
 s+=txt(169,561,'//',16,'middle')+line(79,541,159,541,'#93aaa6')+line(179,541,1040,541,'#93aaa6');
 rows.forEach(([name,d,e,r],i)=>{
 let x=i?230+90*(Date.parse(d)-Date.parse('2018-01-01'))/31557600000:108,a=y(j?r:e),[b,t]=pos[j][i],v=Y(t),right=b>x,col=i===20?'#903883':c;
-let num=j?'$'+r.toFixed(1)+'B':(i===17?'&gt;':i===20?'~':'')+short(e);
-s+='<g tabindex="0" role="button" aria-label="'+name+' '+d+' '+num+'" data-id="'+i+'">'+line(x,a,b+(right?-5:5),v,col,'stroke-width="1.15"')+'<circle cx="'+x+'" cy="'+a+'" r="9" fill="transparent"/>'+(i===20?'<path d="M'+x+' '+(a-8)+'l8 8 -8 8 -8 -8z" fill="'+col+'" stroke="white"/>':'<circle cx="'+x+'" cy="'+a+'" r="5.6" fill="'+col+'" stroke="#faf9f4" stroke-width="1.4"/>')+txt(b,v,names[i]+' <tspan fill="'+col+'" font-weight="600">'+num+'</tspan>',15,right?'start':'end','style="paint-order:stroke;stroke:white;stroke-width:4px;stroke-linejoin:round"')+'</g>'});
-return s+'</svg>'}
+let num=approx(name)+(j?'$'+r.toFixed(1)+'B':(i===17?'&gt;':'')+short(e));
+s+='<g tabindex="0" role="button" aria-label="'+marked(name)+' '+d+' '+num+'" data-id="'+i+'">'+line(x,a,b+(right?-5:5),v,col,'stroke-width="1.15"')+'<circle cx="'+x+'" cy="'+a+'" r="9" fill="transparent"/>'+(i===20?'<path d="M'+x+' '+(a-8)+'l8 8 -8 8 -8 -8z" fill="'+col+'" stroke="white"/>':'<circle cx="'+x+'" cy="'+a+'" r="5.6" fill="'+col+'" stroke="#faf9f4" stroke-width="1.4"/>')+txt(b,v,marked(names[i])+' <tspan fill="'+col+'" font-weight="600">'+num+'</tspan>',15,right?'start':'end','style="paint-order:stroke;stroke:white;stroke-width:4px;stroke-linejoin:round"')+'</g>'});
+return s+(j?txt(1230,599,chartNote,14,'end'):'')+'</svg>'}
 function paired(){
  const green='#006e65',orange='#b04114',ink='#132e36',purple='#833676';
  const label=(x,y,t,size,col,weight=600,anchor='middle',extra='')=>txt(x,y,t,size,anchor,'style="fill:'+col+';font-weight:'+weight+'" '+extra);
@@ -301,16 +304,16 @@ function paired(){
  order.forEach((i,k)=>{
    const [name,d,e,r]=rows[i],x=120+62*k,a=height(e/1000),b=height(r),priv=i===20;
    const date=new Date(d+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'}).replace('Sept','Sep');
-   s+='<g class="pair" tabindex="0" role="button" aria-label="'+name+', '+d+', '+e+' employees, $'+r+' billion revenue" data-id="'+i+'">';
+   s+='<g class="pair" tabindex="0" role="button" aria-label="'+marked(name)+', '+d+', '+approx(name)+e+' employees, '+approx(name)+'$'+r+' billion revenue" data-id="'+i+'">';
    s+='<rect class="lane" x="'+(x-30)+'" y="61" width="60" height="721" fill="'+(priv?'#f0e4f3':'transparent')+'"/>';
    s+=line(x,76,x,630,'#c5cfca','stroke-dasharray="2 5"');
    const offset=Math.abs(a-b)<20?9:0;
    s+='<circle cx="'+(x-offset)+'" cy="'+a+'" r="7.5" fill="'+green+'" stroke="#fff" stroke-width="1.6"/><rect x="'+(x+offset-7)+'" y="'+(b-7)+'" width="14" height="14" rx="1" fill="'+orange+'" stroke="#fff" stroke-width="1.6"/>';
-   s+=label(x,a+(a<=b?-21:21),(i===17?'&gt;':priv?'~':'')+short(e),14,green,700)+label(x,b+(b<a?-21:21),'$'+r.toFixed(1)+'B',14,orange,700);
-   s+=label(x+6,642,priv?'OpenAI¹':i===4?'Aramco':names[i],21,priv?purple:ink,750,'end','transform="rotate(-54 '+(x+6)+' 642)"');
+   s+=label(x,a+(a<=b?-21:21),(i===17?'&gt;':approx(name))+short(e),14,green,700)+label(x,b+(b<a?-21:21),approx(name)+'$'+r.toFixed(1)+'B',14,orange,700);
+   s+=label(x+6,642,i===4?'Aramco':marked(names[i]),21,priv?purple:ink,750,'end','transform="rotate(-54 '+(x+6)+' 642)"');
    s+=label(x,765,date,14,priv?purple:ink,500)+'</g>';
  });
- return s+label(1385,842,'¹ Private valuation',15,purple,600,'end')+'</svg>'
+ return s+label(1385,842,chartNote,15,purple,600,'end')+'</svg>'
 }
 function render(){
  const split=$('#split').checked;
@@ -324,7 +327,7 @@ rows.forEach((r,i)=>select.add(new Option(r[0],i)));
 function highlight(id){document.querySelectorAll('[data-id]').forEach(g=>{g.classList.toggle('dim',id!==''&&g.dataset.id!==id);g.classList.toggle('on',g.dataset.id===id)})}
 function show(id){select.value=id;highlight(id);info.hidden=id==='';if(info.hidden)return;
 let [n,d,e,r,fy,note,...links]=rows[id];
-info.innerHTML='<b>'+n+' · '+d+'</b> &nbsp; '+(id==='17'?'&gt;':id==='20'?'~':'')+e.toLocaleString('en-US')+' employees · $'+Number(r.toFixed(3))+'B revenue · FY ending '+fy+'<p>'+note+'</p>'+links.map((u,k)=>'<a target="_blank" rel="noopener" href="'+u+'">'+(k===0?'Milestone':u.includes('fred.')?'Exchange rate':u.includes('asiae.')?'Alternative date':new URL(u).hostname.replace('www.',''))+' ↗</a>').join('')+'<button style="float:right" onclick="show(\'\')">Clear</button>'}
+info.innerHTML='<b>'+marked(n)+' · '+d+'</b> &nbsp; '+(id==='17'?'&gt;':approx(n))+e.toLocaleString('en-US')+' employees · '+approx(n)+'$'+(approx(n)?r.toFixed(1):Number(r.toFixed(3)))+'B revenue · FY ending '+fy+'<p>'+note+'</p>'+links.map((u,k)=>'<a target="_blank" rel="noopener" href="'+u+'">'+(k===0?'Milestone':u.includes('fred.')?'Exchange rate':u.includes('asiae.')?'Alternative date':new URL(u).hostname.replace('www.',''))+' ↗</a>').join('')+'<button style="float:right" onclick="show(\'\')">Clear</button>'}
 
 function bindPoints(){document.querySelectorAll('[data-id]').forEach(g=>{let i=g.dataset.id;g.onmouseenter=()=>highlight(i);g.onmouseleave=()=>highlight(select.value);g.onclick=()=>{show(i);info.scrollIntoView({block:'nearest'})};g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();g.onclick()}if(e.key==='Escape')show('')}})
 }
