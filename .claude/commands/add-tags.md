@@ -1,15 +1,18 @@
 ---
-description: Auto-generate tags for a blog post or thought
+description: Update TIX topics or tag other content
 ---
 
 Read the `.file` file to get the path of the target content file, then read that content file and analyze it.
 
-Based on the content, suggest appropriate tags and update the file's frontmatter `tags` field.
-
 ## TIX entries
 
-For `content/tix/`, `content/ideas.md`, and `content/quotes.md`, use exactly two tags: `TIX` and one CamelCase `TodayI…` action. Use `TodayIRead` for reading notes/excerpts, `TodayIIdeated` for original ideas, `TodayIQuoted` for quotes, and `TodayIFound` for discoveries. Preserve an existing valid action when it matches the content. Store tags without `#`; the templates add it for display. Remove duplicate, spaced, and abbreviated classifications. Do not add topic tags or the length-based type tags below to TIX entries.
+For `content/tix/`, preserve the three classification tags in order.
+Use `TIX`, the action code and its full name from `data/tix.json`, e.g. `tags: ["TIX", "TIB", "TodayIBlogged"]`.
+Store values without `#`.
+Add relevant subject labels to `topics`, keeping existing topics and avoiding duplicates.
+Preserve the body and other frontmatter.
 
+Leave the running logs in `content/ideas.md` and `content/quotes.md` untouched.
 The remaining rules apply to other content.
 
 ## Rules

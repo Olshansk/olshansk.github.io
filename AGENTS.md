@@ -26,7 +26,7 @@ Project-specific instructions for AI agents working on olshansky.info.
 ### Renaming Posts/Thoughts
 Apply the publication-date workflow below in place to keep filenames, URLs,
 and asset references stable. For an explicitly requested rename, update all of:
-1. Filename: `content/{posts,thoughts}/{date}-{slug}.md`
+1. Filename: `content/tix/{date}-{slug}.md`
 2. Frontmatter: `date:` field in the markdown
 3. Media files: Rename in `static/images/{posts,thoughts}/`
 4. References: Update image/video paths in the markdown content
@@ -43,16 +43,16 @@ and asset references stable. For an explicitly requested rename, update all of:
 
 ## Today I X and reading excerpts
 
-- For a supplied reading excerpt and source URL, use `make new_reading TITLE="..."` to create an individual entry under `content/tix/`, tagged `["TIX", "TodayIRead"]`.
+- For a supplied reading excerpt and source URL, use `make new_reading TITLE="..."` to create an individual entry under `content/tix/`, tagged `["TIX", "TIR", "TodayIRead"]`.
 - Preserve the excerpt verbatim and link the source with its author(s). Set frontmatter `author` to the credited source author(s), not Daniel.
 - Check for duplicate excerpt/source pairs first. Add commentary only when requested.
 - The user's standing instruction is to create blog and TIX/reading content with `draft: false`, so it publishes when its PR is merged. Existing unrelated drafts are not part of a selected publishing batch.
-- `/index.xml` includes all published content. `/posts/index.xml` is blog-only. `/tix/index.xml` includes all Today I X entries; `/tags/todayiquoted/index.xml` and `/tags/todayiread/index.xml` filter quotes and readings. Keep TIX entries out of the Posts list; preserve source attribution.
-- Use `make new_blog`, `make new_quote`, or `make new_excerpt` for new captures. Each target is authorized to commit only its entry in an isolated branch and open its own draft PR. Never merge automatically. Content uses `draft: false`; a draft GitHub PR is a separate review state.
-- Every TIX entry has exactly two classification tags: `TIX` first, then one CamelCase `TodayI…` action, such as `TodayIRead`, `TodayIIdeated`, `TodayIQuoted`, or `TodayIFound`. Classify original ideas as `TodayIIdeated`; classify reading notes and excerpts as `TodayIRead`.
-- Store tag values without `#`; render them with `#` on listing badges and article tag links (e.g. `#TIX #TodayIIdeated`). Do not create abbreviated or spaced variants such as `TIR` or `Today I Read`, or redundant `quote`/`excerpt` tags. Tags are the only classification source; do not add `capture_kind` or `entry_type` fields.
-- Blog captures keep `blog` and their existing topic tags. The older `new_post`, `new_reading`, and `add_quote` targets remain local helpers.
-- `make add_quote` remains the helper for the existing general-purpose `content/quotes.md` log.
+- `/index.xml` includes all published content. `/tix/index.xml` includes all individual entries. Full action feeds such as `/tags/todayiblogged/index.xml` and `/tags/todayiread/index.xml` include only that action.
+- Use `make new_blog`, `make new_quote`, `make new_excerpt` or `make new_tix ACTION=TIT` for new captures. Each target commits only its entry on an isolated branch and opens a separate draft PR. Never merge automatically.
+- Store exactly three classification tags on each entry in `content/tix/`. Use `TIX`, the code and the full action from `data/tix.json`, in that order. For example, use `["TIX", "TIB", "TodayIBlogged"]` for blogs and `["TIX", "TIT", "TodayIThought"]` for thoughts. Ideas use TII and excerpts use TIR.
+- Store tags without `#`. Render the two action badges with `#` and show all three tags in the article footer. Store subject terms separately as `topics`. Do not add a second classification field.
+- When resuming an old draft, update its branch against main, then preview `make migrate_draft FILE="content/posts/example.md"`. Review the destination and add `APPLY=1` to migrate only the selected entry. Check links and media before committing.
+- Running logs at `/ideas/` and `/quotes/` remain separate. Keep their metadata intact and use the log helpers above.
 
 ## Close out reviewed content
 

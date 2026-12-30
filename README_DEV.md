@@ -152,8 +152,33 @@ make new_excerpt TITLE="An excerpt worth keeping" BODY_FILE=/absolute/path/excer
 Dates default to the current day in America/Los_Angeles; pass `DATE` explicitly when capturing another day.
 Quotes and excerpts preserve the supplied text as blockquotes with linked attribution and source author metadata.
 Do not add commentary unless requested.
-Existing `new_post`, `new_reading`, and `add_quote` targets remain local helpers without automatic PR creation.
+Use `new_reading` for a local template. The `add_quote` and `add_tix` helpers update the standalone logs.
+Use any registered code for the generic command.
+
+```bash
+make new_tix ACTION=TIT TITLE="A thought" TEXT="Complete text" DATE=2026-10-17
+```
+
+**Resuming an existing draft**
+
+1. Update the selected draft branch against main and review any conflicts.
+2. Preview `make migrate_draft FILE="content/posts/my-draft.md"`. Older two-tag TIX files can also be upgraded in place.
+3. Repeat with `APPLY=1` to write the converted file. Check its diff, attribution, links, date and draft flag.
+4. Run `make test` and `make test_workflow` before updating that draft PR.
+
+Hugo produces `/llms.txt` and `/llms-full.txt` on each build from published pages. Run `make llms` to inspect them in `public/`.
+
 When an agent invokes a PR target, attach the returned PR URL to the chat.
+
+**Verification**
+
+- `make test` compares the published articles with the filters, feeds, metadata and local links.
+- The Saving Human Intelligence fixture pins the reviewed July blog to the original Markdown hash. Update that fixture only when intentionally editing the source.
+- For the optional browser replay, use Node with Playwright and Chrome installed. Start Hugo on loopback and pass its origin as the first argument. The replay intercepts signup requests, including a failure and retry. Set `TIX_SCREENSHOTS` to a temporary directory to capture the layouts.
+
+```bash
+node tests/replay_tix.cjs http://127.0.0.1:4188
+```
 
 ## Resources
 

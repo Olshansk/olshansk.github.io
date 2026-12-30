@@ -1,0 +1,22 @@
+{{- $full := . -}}
+{{- readFile "templates/llms_intro.md" | strings.TrimSpace }}
+{{- range slice "tix" "book" "movie" "tv" }}
+  {{- $section := . }}
+  {{- $titles := dict "tix" "TIX" "book" "Book Reviews" "movie" "Movie Reviews" "tv" "TV Show Reviews" }}
+  {{- with where site.RegularPages "Section" $section }}
+    {{- printf "\n\n## %s\n" (index $titles $section) }}
+    {{- range .ByDate.Reverse }}
+      {{- $title := .Title }}
+      {{- if eq $section "tix" }}
+        {{- $title = printf "%s (%s)" .Title (.Date.Format "2006-01-02") }}
+      {{- else if .Params.rating }}
+        {{- $title = printf "%s - %v" .Title .Params.rating }}
+      {{- end }}
+      {{- if $full }}
+        {{- printf "\n### %s\n\n%s\n\n---\n" $title (strings.TrimSpace .RawContent) }}
+      {{- else }}
+        {{- printf "\n- [%s](%s)" $title .Permalink }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end }}

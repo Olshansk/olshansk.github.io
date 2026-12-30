@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "caseId": "tix-saving-human-intelligence",
+  "kind": "screen",
+  "adapter": "browser-snapshot",
+  "source": "synthetic",
+  "inputs": [
+    {"ms": 0, "scene": "TIX", "width": 390, "height": 844},
+    {"ms": 0, "scene": "TIX", "width": 1280, "height": 900},
+    {"ms": 400, "scene": "TIB", "width": 390, "height": 844},
+    {"ms": 400, "scene": "TIB", "width": 1280, "height": 900},
+    {"ms": 850, "scene": "footer", "width": 390, "height": 844}
+  ]
+}

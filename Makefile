@@ -16,20 +16,22 @@ help:
 	@printf "\n"
 	@printf "\033[1m=== 📝 Content ===\033[0m\n"
 	@printf "  new_blog / new_quote / new_excerpt  Create one entry and its draft PR\n"
-	@printf "  \033[36mnew_post\033[0m           Create blog post\n"
-	@printf "                     make new_post TITLE=\"...\"\n"
-	@printf "  \033[36mnew_reading\033[0m        Create a publishable TodayIRead entry\n"
+	@printf "  \033[36mnew_tix\033[0m            Create a draft PR for any action in data/tix.json\n"
+	@printf "                     make new_tix ACTION=TIT TITLE=\"...\" TEXT=\"...\"\n"
+	@printf "  \033[36mmigrate_draft\033[0m      Preview a draft migration, add APPLY=1 to write it\n"
+	@printf "                     make migrate_draft FILE=\"path/to/draft.md\"\n"
+	@printf "  \033[36mnew_reading\033[0m        Create a local TodayIRead template\n"
 	@printf "                     make new_reading TITLE=\"...\"\n"
 	@printf "  \033[36mnew_book\033[0m           Create book review\n"
 	@printf "  \033[36mnew_movie\033[0m          Create movie review\n"
 	@printf "  \033[36mnew_tv_show\033[0m        Create TV show review\n"
-	@printf "  \033[36madd_tags\033[0m           Auto-generate tags for content file\n"
-	@printf "                     make add_tags FILE=\"content/posts/my-post.md\"\n"
-	@printf "  \033[36medit_post\033[0m          Edit/proofread a blog post\n"
-	@printf "                     make edit_post FILE=\"content/posts/my-post.md\"\n"
+	@printf "  \033[36madd_tags\033[0m           Update TIX topics or tag other content\n"
+	@printf "                     make add_tags FILE=\"content/tix/my-post.md\"\n"
+	@printf "  \033[36medit_post\033[0m          Edit/proofread a TIX entry\n"
+	@printf "                     make edit_post FILE=\"content/tix/my-post.md\"\n"
 	@printf "  \033[36madd_quote\033[0m          Add a dated quote\n"
 	@printf "                     make add_quote TEXT=\"...\" AUTHOR=\"...\" DATE=YYYY-MM-DD\n"
-	@printf "  \033[36madd_tix\033[0m            Add a dated TIX entry\n"
+	@printf "  \033[36madd_tix\033[0m            Add a dated entry to the ideas log\n"
 	@printf "                     make add_tix TEXT=\"...\" TITLE=\"...\" DATE=YYYY-MM-DD\n"
 	@printf "\n"
 	@printf "\033[1m=== 📄 Resume ===\033[0m\n"
@@ -38,8 +40,7 @@ help:
 	@printf "  \033[36mresume_deps\033[0m        Install LaTeX dependencies (BasicTeX)\n"
 	@printf "\n"
 	@printf "\033[1m=== 🤖 LLMs ===\033[0m\n"
-	@printf "  \033[36mllms\033[0m               Generate llms.txt and llms-full.txt (skip if up to date)\n"
-	@printf "  \033[36mllms_regenerate\033[0m    Force regenerate llms.txt and llms-full.txt\n"
+	@printf "  \033[36mllms\033[0m               Build the site with llms.txt and llms-full.txt in public/\n"
 	@printf "\n"
 	@printf "\033[1m=== 🐍 Python (uv) ===\033[0m\n"
 	@printf "  \033[36mpy_sync\033[0m            Sync the uv environment from uv.lock\n"
@@ -91,14 +92,23 @@ test_workflow:
 # Content
 #################
 
-.PHONY: new_post
-new_post:
-	@if [ -z "$(TITLE)" ]; then \
-		echo "Error: TITLE is required. Usage: make new_post TITLE=\"My Post\""; \
-		exit 1; \
-	fi
-	@OUTPUT=$$(./scripts/create_content.sh post "$(TITLE)" | grep "^Created:" | sed 's/^Created: //'); \
-	echo "$$OUTPUT" > .file && claude -p --permission-mode acceptEdits "/add-tags" && rm -f .file
+# Each invocation creates one isolated content branch and draft PR.
+CAPTURE_TARGETS := new_blog new_quote new_excerpt new_tix
+.PHONY: $(CAPTURE_TARGETS)
+# Preserve literal dollar amounts and Markdown before Make expands references.
+export TITLE TEXT BODY_FILE SOURCE AUTHOR
+$(CAPTURE_TARGETS): override TITLE := $(value TITLE)
+$(CAPTURE_TARGETS): override TEXT := $(value TEXT)
+$(CAPTURE_TARGETS): override BODY_FILE := $(value BODY_FILE)
+$(CAPTURE_TARGETS): override SOURCE := $(value SOURCE)
+$(CAPTURE_TARGETS): override AUTHOR := $(value AUTHOR)
+$(CAPTURE_TARGETS):
+	@uv run python scripts/content_pr.py $(patsubst new_%,%,$@)
+
+.PHONY: migrate_draft
+migrate_draft:
+	@test -n "$$FILE" || { echo 'Usage: make migrate_draft FILE=path/to/draft.md [APPLY=1]'; exit 1; }
+	@uv run python scripts/migrate_writing.py "$$FILE" $(if $(filter 1,$(APPLY)),--apply)
 
 .PHONY: new_reading
 new_reading:
@@ -131,7 +141,7 @@ new_book:
 .PHONY: add_tags
 add_tags:
 	@if [ -z "$(FILE)" ]; then \
-		echo "Error: FILE is required. Usage: make add_tags FILE=content/posts/my-post.md"; \
+		echo "Error: FILE is required. Usage: make add_tags FILE=content/tix/my-post.md"; \
 		exit 1; \
 	fi
 	@if [ ! -f "$(FILE)" ]; then \
@@ -144,7 +154,7 @@ add_tags:
 .PHONY: edit_post
 edit_post:
 	@if [ -z "$(FILE)" ]; then \
-		echo "Error: FILE is required. Usage: make edit_post FILE=content/posts/my-post.md"; \
+		echo "Error: FILE is required. Usage: make edit_post FILE=content/tix/my-post.md"; \
 		exit 1; \
 	fi
 	@if [ ! -f "$(FILE)" ]; then \
@@ -233,11 +243,7 @@ resume_deps:
 
 .PHONY: llms
 llms:
-	@./scripts/generate_llms.sh
-
-.PHONY: llms_regenerate
-llms_regenerate:
-	@./scripts/generate_llms.sh --force
+	@hugo --environment production
 
 #################
 # Maintenance
@@ -264,14 +270,3 @@ todo:
 		--exclude-dir=vendor \
 		--exclude="*.log" \
 		--color=always || echo "No TODO items found"
-
-# Each invocation creates one isolated content branch and draft PR.
-.PHONY: new_blog new_quote new_excerpt
-new_blog new_quote new_excerpt: export TITLE := $(TITLE)
-new_blog new_quote new_excerpt: export TEXT := $(TEXT)
-new_blog new_quote new_excerpt: export BODY_FILE := $(BODY_FILE)
-new_blog new_quote new_excerpt: export SOURCE := $(SOURCE)
-new_blog new_quote new_excerpt: export AUTHOR := $(AUTHOR)
-new_blog new_quote new_excerpt: export DATE := $(DATE)
-new_blog new_quote new_excerpt:
-	@uv run python scripts/content_pr.py $(patsubst new_%,%,$@)

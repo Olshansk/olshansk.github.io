@@ -1,4 +1,4 @@
-"""Create one blog, quote, or excerpt entry in an isolated draft pull request."""
+"""Create one TIX entry in an isolated draft pull request."""
 
 from __future__ import annotations
 
@@ -14,25 +14,28 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
+from tix_tags import tags_for
+
 ROOT = Path(__file__).resolve().parents[1]
+PRESETS = {"blog": "TIB", "quote": "TIQ", "excerpt": "TIR"}
 
 
 def build_entry(kind: str, values: dict[str, str]) -> tuple[Path, str]:
     """Validate one capture and render its frontmatter and unmodified body.
 
     How:
-    1. Validate the title, local date, body, and source attribution.
-    2. Assign the section and content tag without changing supplied prose.
-    3. Render JSON-compatible YAML scalars and a dated destination path.
+    1. Resolve the action before validating the title, date and body.
+    2. Format quotes and excerpts with their original attribution.
+    3. Render JSON-compatible YAML scalars and a dated TIX path.
     """
+    code = values.get("ACTION", "").strip() if kind == "tix" else PRESETS.get(kind, "")
+    tags = tags_for(code)
     title = values.get("TITLE", "").strip()
     slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
     if not title or not slug:
         raise ValueError("TITLE must contain at least one ASCII letter or number")
     day = values.get("DATE") or datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
     datetime.strptime(day, "%Y-%m-%d")
-    if kind not in {"blog", "quote", "excerpt"}:
-        raise ValueError("Expected blog, quote, or excerpt")
     body = values.get("TEXT", "")
     if values.get("BODY_FILE"):
         if body:
@@ -42,14 +45,13 @@ def build_entry(kind: str, values: dict[str, str]) -> tuple[Path, str]:
         raise ValueError("Supply TEXT or BODY_FILE with the entry's complete text")
     source = values.get("SOURCE", "").strip()
     author = values.get("AUTHOR", "").strip()
-    if kind == "excerpt" and (not source or not author):
+    if code == "TIR" and (not source or not author):
         raise ValueError("Excerpts require SOURCE and AUTHOR")
     if source and (urlsplit(source).scheme not in {"http", "https"} or not urlsplit(source).netloc):
         raise ValueError("SOURCE must be an absolute HTTP(S) URL")
-    fields = {"title": title, "date": day, "draft": False, "tags": [kind]}
-    if kind != "blog":
+    fields = {"title": title, "date": day, "draft": False, "tags": tags}
+    if code in {"TIQ", "TIR"}:
         fields.update(ShowToc=False, ShowReadingTime=False, ShowWordCount=False, ShowPostNavLinks=False)
-        fields["tags"] = ["TIX", "TodayIRead" if kind == "excerpt" else "TodayIQuoted"]
         # An empty source author must not inherit the site's curator as attribution.
         fields["author"] = [author]
         body = "\n".join("> " + line if line else ">" for line in body.split("\n"))
@@ -58,9 +60,10 @@ def build_entry(kind: str, values: dict[str, str]) -> tuple[Path, str]:
             attribution += (", " if attribution else "") + f"<{source}>"
         if attribution:
             body += "\n\n— " + attribution
+    else:
+        fields["author"] = "Daniel Olshansky"
     header = "\n".join(f"{key}: {json.dumps(value, ensure_ascii=False)}" for key, value in fields.items())
-    section = "posts" if kind == "blog" else "tix"
-    return Path("content") / section / f"{day}-{slug}.md", f"---\n{header}\n---\n\n{body}\n"
+    return Path("content/tix") / f"{day}-{slug}.md", f"---\n{header}\n---\n\n{body}\n"
 
 
 def run(*args: str, cwd: Path = ROOT) -> str:
@@ -85,16 +88,19 @@ def main() -> int:
         run("gh", "auth", "status")
         run("git", "fetch", "origin", "main")
         branch = f"codex/{kind}-{path.stem}-{uuid.uuid4().hex[:8]}"
-        worktree = Path(tempfile.mkdtemp(prefix="blog-capture-")) / "worktree"
+        worktree = Path(tempfile.mkdtemp(prefix="tix-capture-")) / "worktree"
         run("git", "worktree", "add", "-b", branch, str(worktree), "origin/main")
         destination = worktree / path
         if destination.exists():
             raise ValueError(f"Entry already exists: {path}")
-        if kind != "blog":
-            body = content.split("---\n\n", 1)[1]
-            for existing in (worktree / "content/tix").glob("*.md"):
-                if body.strip() in existing.read_text():
-                    raise ValueError(f"Duplicate capture: {existing.name}")
+        body = content.split("---\n\n", 1)[1]
+        for existing in (worktree / "content/tix").glob("*.md"):
+            if existing.name == "_index.md":
+                continue
+            text = existing.read_text()
+            previous = text.split(text[:3], 2)[-1].strip()
+            if body.strip() == previous:
+                raise ValueError(f"Duplicate capture: {existing.name}")
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_text(content)
         run("git", "submodule", "update", "--init", "--recursive", "--", "themes/PaperMod", cwd=worktree)
@@ -106,12 +112,12 @@ def main() -> int:
         run("git", "commit", "-m", f"docs({kind}): {title}", cwd=worktree)
         run("git", "push", "-u", "origin", branch, cwd=worktree)
         body_file = worktree.parent / "pr-body.md"
+        stamp = datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%d/%m/%y")
         body_file.write_text(
-            f"Add the {kind} entry **{title}** at `{path}`.\n\n"
+            f"[{stamp}] Add the {kind} entry **{title}** at `{path}`.\n\n"
             f"Capture type: `{kind}`. Only this entry is included.\n\n"
             "Validation: `make test`, production Hugo build, and `git diff --check`.\n"
         )
-        stamp = datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%d/%m/%y")
         url = run("gh", "pr", "create", "--draft", "--base", "main", "--head", branch,
                   "--title", f"[{stamp}] {kind.title()}: {title}", "--body-file", str(body_file), cwd=worktree)
         print(url)

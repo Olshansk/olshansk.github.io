@@ -2,7 +2,7 @@
 title: "{{TITLE}}"
 date: {{DATE}}
 draft: false
-tags: ["TIX", "TodayIRead"]
+tags: ["TIX", "TIR", "TodayIRead"]
 ShowToc: false
 ShowReadingTime: false
 ShowWordCount: false
