@@ -1,5 +1,5 @@
 ---
-title: 'How big were they at $1T?'
+title: 'The Faster I can Build, the Slower I need to Write'
 date: 2026-12-23
 draft: false
 author: ["Boris Cherny"]
@@ -33,7 +33,9 @@ How does that compare with the headcounts of other companies when they hit $1T?
 Here’s what I had Codex put together.
 
 <details style="background: var(--code-bg); border-radius: 6px; padding: 0 14px; font-size: 0.9em; line-height: 1.55; margin-bottom: 8px;">
-<summary style="cursor: pointer; padding: 10px 0; font-weight: 600; color: var(--writing-accent);">About the chart and data</summary>
+<summary style="cursor: pointer; padding: 10px 0; font-weight: 600; color: var(--writing-accent);">About the infographic</summary>
+
+I annotated the original PDF by hand but had this infographic vibed. There’s value in both.
 
 **Limitations.** Codex generated this chart, and I didn’t verify the data by hand. It doesn’t distinguish contractors from full-time employees or engineers from everyone else.
 
@@ -65,58 +67,17 @@ Then came digital calculators, graphing calculators, and Excel.
 - The **time and attention** you lose switching contexts
 - The **invisible cost** of friction when something is hard enough that, over time, you stop trying
 
-Sometimes you pay up front.
-Other times you take on debt.
-There’s a time and a place for both.
+## The faster I build, the slower I write
 
-**You can accumulate debt in different parts of life.**
-I think about technical debt, financial debt, and what I’m borrowing against when I sacrifice my health or simplicity.
+I had ChatGPT put together the infographic above in a matter of minutes.
+Yet here I am, spending considerably more time reading, annotating, and writing about the article that prompted it.
 
-## Paying for Hidden Bugs
-
-Sometimes I pay for the time I saved writing code when I have to debug it.
-
-> “In March I shipped a bug that made Claude forgetful for two weeks […]. Opus 4.6 still missed it, and Opus 4.7, released ten weeks later, caught it.”
-
-I love this because it shows the value of taking on debt until models get smarter.
-There’s value in solving things immediately, but if it’s not a P0, put it on the backlog for the next model.
-
-On a different note, I feel like people make a big deal out of bugs caused by hallucinations, which I’m seeing a lot less often, or bugs we’ve never seen before.
-
-At the very least, I’m seeing a lot fewer bugs caused by referencing the wrong variable, constant, or function.
-
-With higher-level programming languages, we moved away from bugs caused by using the wrong register.
-With LLMs, I’m seeing the same thing happen with references to the wrong object.
-
-Any of these bugs can have major consequences.
-It’s still our responsibility to build the guardrails, processes, and tools to observe, catch, and fix them.
-
-## Exponential intelligence
-
-What caught my attention was how little time passed between those two model releases.
-Ten weeks.
-
-> “It is becoming harder to see ahead.”
-
-It feels like technology has entered its fog of war era.
-
-If you’ve ever played a game where fog of war was a core mechanic, you know the feeling.
-It wasn’t scary.
-It was exhilarating.
-It’s part of the fun.
-You still proceed with caution and make calculated moves.
-
-> “[…] one or two engineers own products and features that previously would have required dozens or hundreds of engineers. […] In a growing number of domains, we have to keep finding harder problems to give the model. […] As building software hits less friction, the time it takes to complete work is collapsing.”
-
-## Clarity of thought & sight
-
-The faster I can build, the more I feel the need to slowly write.
+Why?
 
 I’ve started using my [reMarkable](https://remarkable.com) tablet to read and annotate blog posts by hand.
 I need to get away from screens, write by hand, and occasionally write a reflection like this one.
 
-Sometimes I vibe an infographic like the one above.
-Other times I need to draw it out on a whiteboard or in [Excalidraw](https://excalidraw.com).
+Sometimes I need to draw things out on a whiteboard or in [Excalidraw](https://excalidraw.com).
 
 **I remember what I produce, not what I consume.** We need to maintain the muscle of Recall over precision.
 
@@ -142,3 +103,52 @@ Here’s how Boris put it.
 I agree, with one small edit.
 
 By the time we can **articulate** it, we can simply **build it**.
+
+---
+
+## A few other reflections
+
+### Paying for Hidden Bugs
+
+Sometimes you pay up front.
+Other times you take on debt.
+There’s a time and a place for both.
+
+**You can accumulate debt in different parts of life.**
+I think about technical debt, financial debt, and what I’m borrowing against when I sacrifice my health or simplicity.
+
+Sometimes I pay for the time I saved writing code when I have to debug it.
+
+> “In March I shipped a bug that made Claude forgetful for two weeks […]. Opus 4.6 still missed it, and Opus 4.7, released ten weeks later, caught it.”
+
+I love this because it shows the value of taking on debt until models get smarter.
+There’s value in solving things immediately, but if it’s not a P0, put it on the backlog for the next model.
+
+### The evolution of software bugs
+
+I feel like people make a big deal out of bugs caused by hallucinations, which I’m seeing a lot less often, or bugs we’ve never seen before.
+
+At the very least, I’m seeing a lot fewer bugs caused by referencing the wrong variable, constant, or function.
+
+With higher-level programming languages, we moved away from bugs caused by using the wrong register.
+With LLMs, I’m seeing the same thing happen with references to the wrong object.
+
+Any of these bugs can have major consequences.
+It’s still our responsibility to build the guardrails, processes, and tools to observe, catch, and fix them.
+
+### The fog of war
+
+What caught my attention was how little time passed between Opus 4.6 and 4.7.
+Ten weeks.
+
+> “It is becoming harder to see ahead.”
+
+It feels like technology has entered its fog of war era.
+
+If you’ve ever played a game where fog of war was a core mechanic, you know the feeling.
+It wasn’t scary.
+It was exhilarating.
+It’s part of the fun.
+You still proceed with caution and make calculated moves.
+
+> “[…] one or two engineers own products and features that previously would have required dozens or hundreds of engineers. […] In a growing number of domains, we have to keep finding harder problems to give the model. […] As building software hits less friction, the time it takes to complete work is collapsing.”
