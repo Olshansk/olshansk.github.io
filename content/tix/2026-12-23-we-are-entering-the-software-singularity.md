@@ -22,7 +22,7 @@ Take Elon Musk, give or take $100B.
 
 ## How many engineers does it take to get to $1T?
 
-> “At Anthropic, the output of one product engineer is what the output of 10-100 engineers used to be a couple of years ago [...]. What took hundreds of engineers several years now takes a handful of engineers a few months.”
+> “At Anthropic, the output of one product engineer is what the output of 10-100 engineers used to be a couple of years ago […]. What took hundreds of engineers several years now takes a handful of engineers a few months.”
 
 I did some back-of-the-envelope math.
 Anthropic is a $1T company with somewhere between 5,000 and 10,000 employees.
@@ -35,18 +35,16 @@ Here’s what I had Codex put together.
 <details style="background: var(--code-bg); border-radius: 6px; padding: 0 14px; font-size: 0.9em; line-height: 1.55; margin-bottom: 8px;">
 <summary style="cursor: pointer; padding: 10px 0; font-weight: 600; color: var(--writing-accent);">About the chart and data</summary>
 
-**What I compared.** I wanted a rough sense of how big these companies were, in revenue and headcount, when they crossed the Titan threshold.
-
 **Limitations.** Codex generated this chart, and I didn’t verify the data by hand. It doesn’t distinguish contractors from full-time employees or engineers from everyone else.
 
-[Explore the chart and sources](/images/tix/2026-12-23-software-singularity-chart/) · [Download the data](/images/tix/2026-12-23-software-singularity-chart/first-trillion.csv)
+[Download the data](/images/tix/2026-12-23-software-singularity-chart/first-trillion.csv)
 
 </details>
 
 <a href="/images/tix/2026-12-23-software-singularity-chart/"><img loading="lazy" src="/images/tix/2026-12-23-software-singularity-chart/first-trillion.png" alt="Employees and annual revenue at $1T. Apple had 123,000 employees, Meta had 58,600 and Anthropic had about 5,300. OpenAI is shown at its private valuation." width="2760" height="1880" style="width: 100%; max-width: 100%; height: auto; margin-inline: auto; transform: none;" /></a>
 
-On paper, that puts Anthropic in the same ballpark as Meta and Tesla.
-But Boris is talking about what one product engineer can get done, and I’m counting everyone on payroll.
+Both Meta (58,600 employees) and Tesla (70,800) fall within my hypothetical range of 50,000 to 100,000.
+But there’s a catch. Boris is talking about what one product engineer can get done. I’m applying that 10x multiplier to everyone on Anthropic’s payroll.
 
 So what’s actually getting cheaper for that one engineer?
 
@@ -54,7 +52,7 @@ So what’s actually getting cheaper for that one engineer?
 
 > “transaction cost: the overhead between what a person wants and a machine doing it.”
 
-This made me think of a point I made about the evolution of human calculators.
+This reminded me of [a point I made about the evolution of human calculators](/tix/2026-12-06-spreadsheets-and-software/).
 
 We used to do the math in our heads.
 We got the abacus.
@@ -63,24 +61,27 @@ Then came digital calculators, graphing calculators, and Excel.
 
 **Transaction costs** come in all shapes and sizes.
 
-- The effort it takes to get the result you want
-- The time and attention you lose switching contexts
-- The invisible cost of friction when something is hard enough that, over time, you stop trying
+- The **effort** it takes to get the result you want
+- The **time and attention** you lose switching contexts
+- The **invisible cost** of friction when something is hard enough that, over time, you stop trying
 
 Sometimes you pay up front.
 Other times you take on debt.
 There’s a time and a place for both.
 
-You can accumulate debt in different parts of your life, too.
+**You can accumulate debt in different parts of life.**
 I think about technical debt, financial debt, and what I’m borrowing against when I sacrifice my health or simplicity.
 
-## Hidden bugs
+## Paying for Hidden Bugs
 
 Sometimes I pay for the time I saved writing code when I have to debug it.
 
-> “In March I shipped a bug that made Claude forgetful for two weeks [...]. Opus 4.6 still missed it, and Opus 4.7, released ten weeks later, caught it.”
+> “In March I shipped a bug that made Claude forgetful for two weeks […]. Opus 4.6 still missed it, and Opus 4.7, released ten weeks later, caught it.”
 
-Sometimes I feel like we make a big deal out of bugs caused by hallucinations, which I’m seeing a lot less often, or bugs we’ve never seen before.
+I love this because it shows the value of taking on debt until models get smarter.
+There’s value in solving things immediately, but if it’s not a P0, put it on the backlog for the next model.
+
+On a different note, I feel like people make a big deal out of bugs caused by hallucinations, which I’m seeing a lot less often, or bugs we’ve never seen before.
 
 At the very least, I’m seeing a lot fewer bugs caused by referencing the wrong variable, constant, or function.
 
@@ -105,15 +106,7 @@ It was exhilarating.
 It’s part of the fun.
 You still proceed with caution and make calculated moves.
 
-> “[...] one or two engineers own products and features that previously would have required dozens or hundreds of engineers.”
->
-> [...]
->
-> “In a growing number of domains, we have to keep finding harder problems to give the model.”
->
-> [...]
->
-> “As building software hits less friction, the time it takes to complete work is collapsing.”
+> “[…] one or two engineers own products and features that previously would have required dozens or hundreds of engineers. […] In a growing number of domains, we have to keep finding harder problems to give the model. […] As building software hits less friction, the time it takes to complete work is collapsing.”
 
 ## Clarity of thought & sight
 
@@ -130,9 +123,9 @@ Other times I need to draw it out on a whiteboard or in [Excalidraw](https://exc
 I’m writing this to force myself to slow down, reflect on what I’ve read, and clarify my thinking.
 In a world where everything can be done quickly, there’s value in slowing down.
 
-> “I am increasingly finding that most of the work it takes to build software is no longer the coding; rather, it is articulating what should be built [...]”
+> “I am increasingly finding that most of the work it takes to build software is no longer the coding; rather, it is articulating what should be built […]”
 
-> “In some cases, it still requires significant human effort to steer the model to produce the correct code [...]”
+> “In some cases, it still requires significant human effort to steer the model to produce the correct code […]”
 
 Why are some things still hard?
 Why do they take time?
@@ -149,7 +142,7 @@ Going from zero to one, with all that ambiguity, is still difficult.
 
 Here’s how Boris put it.
 
-> “[...] by the time we can **imagine it**, we can simply **build it**.”
+> “[…] by the time we can **imagine it**, we can simply **build it**.”
 
 I agree, with one small edit.
 
