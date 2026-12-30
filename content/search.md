@@ -1,5 +1,6 @@
 ---
 title: "Search"
 layout: "search"
-placeholder: "Search books, movies, shows, posts..."
+outputs: ["HTML"]
+placeholder: "Search TIX, books, movies, shows..."
 ---

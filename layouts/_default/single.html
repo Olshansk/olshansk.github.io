@@ -1,5 +1,5 @@
 {{- define "main" }}
-{{- $isWriting := in (slice "posts" "tix") .Section }}
+{{- $isWriting := eq .Section "tix" }}
 
 <article class="post-single{{ if $isWriting }} writing-page{{ end }}">
   <header class="post-header post-header-with-copy-markdown">

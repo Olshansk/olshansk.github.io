@@ -1,0 +1,10 @@
+{{/* Only action terms use the writing archive. Prefer full names for canonical URLs. */}}
+{{ range $code, $name := site.Data.tix.actions }}
+  {{ $canonical := printf "tags/%s/" (lower $name) | absURL }}
+  {{ range slice $code $name }}
+    {{ $params := dict "canonicalURL" $canonical "tixCode" $code }}
+    {{ $.AddPage (dict "kind" "term" "path" (lower .) "title" . "layout" "writing" "params" $params) }}
+  {{ end }}
+{{ end }}
+{{ $params := dict "canonicalURL" ("tix/" | absURL) "tixCode" "TIX" }}
+{{ .AddPage (dict "kind" "term" "path" "tix" "title" "TIX" "layout" "writing" "params" $params) }}

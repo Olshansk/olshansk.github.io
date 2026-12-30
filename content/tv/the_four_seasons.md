@@ -11,7 +11,7 @@ rating = "⭐⭐⭐"
 rotten_tomatoes_url = "https://www.rottentomatoes.com/tv/the_four_seasons_2025/s01"
 +++
 
-This was a fun pallet cleanser after watching [Zero Day](/tv/zero_day.md).
+This was a fun pallet cleanser after watching [Zero Day](/tv/zero_day/).
 
 I enjoyed, but I didn't love it not hate it. I can't say it was good, but it was better than mediocre.
 

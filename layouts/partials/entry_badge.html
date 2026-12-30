@@ -1,8 +1,6 @@
-{{- $kind := partial "entry_type.html" . -}}
-{{- if in .Params.tags "TIX" -}}
-  {{- range .Params.tags -}}
-<span class="entry-badge entry-badge-{{ $kind }}">#{{ . }}</span>
+{{- $kind := partial "entry_type.html" (index .Params.tags 2) -}}
+{{- range .GetTerms "tags" -}}
+  {{- if ne .LinkTitle "TIX" -}}
+    <a class="entry-badge entry-badge-{{ $kind }}" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>
   {{- end -}}
-{{- else -}}
-<span class="entry-badge entry-badge-{{ $kind }}">{{ $kind | humanize }}</span>
 {{- end -}}

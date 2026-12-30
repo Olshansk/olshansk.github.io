@@ -1,0 +1,12 @@
+{{- $pages := where .page.RegularPages "Section" "tix" -}}
+<header class="page-header writing-section-header">
+  <h1>TIX</h1>
+  {{ with .page.OutputFormats.Get "RSS" }}<a class="section-rss" href="{{ .RelPermalink }}">RSS</a>{{ end }}
+</header>
+{{ partial "tix_filters.html" .active }}
+{{ range $pages.ByDate.Reverse.GroupByDate "2006" }}
+<section class="year-section">
+  <div class="year-header"><h2 class="year-title">{{ .Key }}</h2></div>
+  {{ range .Pages }}{{ partial "writing_entry.html" . }}{{ end }}
+</section>
+{{ end }}

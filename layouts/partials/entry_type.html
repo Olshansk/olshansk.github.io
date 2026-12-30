@@ -1,16 +1,2 @@
-{{- $tags := apply (.Params.tags | default slice) "lower" "." -}}
-{{- $kind := "note" -}}
-{{- if in $tags "todayiquoted" -}}
-  {{- $kind = "quote" -}}
-{{- else if in $tags "todayiideated" -}}
-  {{- $kind = "idea" -}}
-{{- else if in $tags "todayifound" -}}
-  {{- $kind = "found" -}}
-{{- else if in $tags "todayiread" -}}
-  {{- $kind = "reading" -}}
-{{- else if in $tags "thought" -}}
-  {{- $kind = "thought" -}}
-{{- else if eq .Section "posts" -}}
-  {{- $kind = "blog" -}}
-{{- end -}}
-{{- return $kind -}}
+{{- $styles := dict "TodayIQuoted" "quote" "TodayIIdeated" "idea" "TodayIRead" "reading" "TodayIThought" "thought" "TodayIBlogged" "blog" -}}
+{{- return (index $styles . | default "note") -}}

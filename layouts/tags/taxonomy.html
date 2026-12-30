@@ -1,0 +1,12 @@
+{{ define "main" }}
+<header class="page-header"><h1>{{ .Title }}</h1></header>
+<ul class="terms-tags">
+  {{ range .Data.Terms.Alphabetical }}
+    {{ $pages := .Page.RegularPages }}
+    {{ if .Page.Params.tixCode }}{{ $pages = where $pages "Section" "tix" }}{{ end }}
+    {{ if $pages }}
+      <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <sup>{{ len $pages }}</sup></a></li>
+    {{ end }}
+  {{ end }}
+</ul>
+{{ end }}

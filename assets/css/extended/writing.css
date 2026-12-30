@@ -1,4 +1,5 @@
-/* A small visual hierarchy for blog posts and Today I X entries. */
+/* PaperMod leaves a separator when there is only one language. */
+.lang-switch li:only-child { display: none; }
 :root {
   --writing-accent: #42685f;
   --badge-bg: #eaf1ee;
@@ -30,6 +31,9 @@
   line-height: 1.6;
   letter-spacing: .04em;
 }
+/* Keep badge links above the whole-card link. */
+.writing-entry .entry-badge { position: relative; z-index: 2; }
+a.entry-badge:hover { text-decoration: underline; }
 .entry-badge-quote {
   background: var(--quote-bg);
   color: var(--quote-ink);
@@ -107,19 +111,11 @@ body.dark:has(.writing-page) { background: var(--theme); }
 .writing-page .post-content {
   line-height: 1.8;
 }
-.writing-page .post-content blockquote {
+.writing-page .post-content blockquote:not(.twitter-tweet) {
   border-inline-start: 3px solid var(--writing-accent);
   background: var(--code-bg);
   padding: 16px 22px;
   margin: 24px 0;
-}
-.writing-section-header .section-rss {
-  display: inline-block;
-  margin-top: 16px;
-  font-size: 14px;
-  color: var(--secondary);
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 @media (max-width: 600px) {
   /* Keep TIX reachable without a horizontally clipped mobile menu. */

@@ -38,7 +38,7 @@ I'm writing this review 6–12 months after reading the book. After such a long 
 
 ## Quotes  <!-- omit in toc -->
 
-These are shortened, verbatim excerpts from the book, grouped chronologically. Timestamps, links, metadata, and longer transcript passages are omitted. See the [full raw set of quotes](./2025-12-01-source-code-my-beginnings-raw/).
+These are shortened, verbatim excerpts from the book, grouped chronologically. Timestamps, links, metadata, and longer transcript passages are omitted. See the [full raw set of quotes](/book/2025-12-01-source-code-my-beginnings-raw/).
 
 - [Curiosity, School, and Computers](#curiosity-school-and-computers)
   - [Chapter Six: Free Time](#chapter-six-free-time)
