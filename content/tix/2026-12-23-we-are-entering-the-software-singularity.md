@@ -120,8 +120,9 @@ Sometimes I pay for the time I saved writing code when I have to debug it.
 
 > “In March I shipped a bug that made Claude forgetful for two weeks […]. Opus 4.6 still missed it, and Opus 4.7, released ten weeks later, caught it.”
 
-**I love this because it shows the value of taking on debt until models get smarter.**
-There’s value in solving things immediately, but if it’s not a P0, put it on the backlog for the next model.
+**I love this because it shows the potential value of selectively taking on technical debt as models get smarter.**
+There’s value in solving things immediately.
+But if it’s not a P0, I might put it on the backlog for the next model, depending on the problem.
 
 ### The evolution of software bugs
 
