@@ -20,8 +20,7 @@ To me, putting on the glasses is like taking a stimulant (Vyvanse, nicotine, Add
 
 * It brings focus, control, simplicity, and reliability.
 * It tames the beast.
-* It puts me in the state that seems to come naturally to others. The one I need for day-to-day life and to fit into society.
-* It's how I look "normal."
+* It puts me in the state I need to go about my day and fit into society. The one that seems to come naturally to everyone else.
 
 ## Taking the glasses off
 
@@ -31,6 +30,6 @@ Taking them off is powerful.
 * With great power comes great responsibility. I have to figure out how to harness it.
 * I need to be able to tame it, control it, and let it loose sometimes. Just not all the time.
 
-Putting the glasses on is how I look normal.
+Putting the glasses on is how I look "normal."
 
 Taking them off is how I become one of the X-Men. It's how I go above and beyond.
