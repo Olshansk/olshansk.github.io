@@ -16,6 +16,6 @@ You get the same level of autonomy, ownership, and responsibility to see somethi
 
 With AI, you don't really need a team of engineers to take something from zero to one anymore.
 
-I think of technical FDEs as **"mini founders"** operating in **startup on easy mode**.
+I think of technical FDEs as **"mini founders."** You're basically running a **startup on easy mode**.
 
 Long story short, I'm an FDE now.
